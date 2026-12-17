@@ -1,0 +1,891 @@
+{
+  "origin": "https://dawn.xyz",
+  "records": [
+    {
+      "url": "https://dawn.xyz/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 26461,
+      "sha256": "e2c1da6759921cd92b412101ca15ef12752e3856aa8db623dcdd8fda2abb5ecf"
+    },
+    {
+      "url": "https://dawn.xyz/download",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 56548,
+      "sha256": "e92a59c1e5f92c80b54b92aefba067c44a9c49f386f38fd8805853cc8a195527"
+    },
+    {
+      "url": "https://dawn.xyz/privacy",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 119096,
+      "sha256": "98d2c58fef759a3bfff9e3a599f73212685790d199790e0b278cbd934ff93da8"
+    },
+    {
+      "url": "https://dawn.xyz/robots.txt",
+      "status": 200,
+      "type": "text/plain",
+      "bytes": 62,
+      "sha256": "58eacdc3c6711f5f453d4d4045fcb505a4190d953ba7c81fd6aa28b943ba3033"
+    },
+    {
+      "url": "https://dawn.xyz/sitemap.xml",
+      "status": 200,
+      "type": "application/xml",
+      "bytes": 656,
+      "sha256": "56635d9b71dc21f9f500e78a27770e76b52f635af79d8e0e74d536cec1654b58"
+    },
+    {
+      "url": "https://dawn.xyz/.vite/manifest.json",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/manifest.json",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/assets/phone/iphone-16-pro-natural-titanium.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 33274,
+      "sha256": "b96dd0f3fa6ee9b0c388f1844cda4745ef1599b3f0e3315bd4cbdd7cb29d4617"
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2qh28fs1m7yk8.css",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 5183,
+      "sha256": "f07663eb9dd60134871399cb8364edd616c81a59b45be5a72cf2b77c35c779dc",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0k9o62posu3yx.css",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 16966,
+      "sha256": "022514bcffe248f92a21c160ea16f0aa37eb5e6be32fd6f79892a4b91178845f",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1b4hue2xgd-yh.css",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 45145,
+      "sha256": "04240e91faecad7fcc800c14014d3502e8ab022eae8b121ef4b0cb6ebf76bfcb",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2o00lyrwnhtav.css",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 24435,
+      "sha256": "b20ff7bfe633797ff2c18aa2f8ebb285be40090fd9363974a63db05fb4172204",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 450,
+      "sha256": "05b22a27953e10f06f036f9691298381c48763044cdb9ab16f9de7a62b61580f",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/011sg-_6pc49t.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 33222,
+      "sha256": "137f395904bb931d26b23dadd4484fc5a884e318143bedea91e7809150c3fbc1",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2ty0drc6ne7c7.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 235501,
+      "sha256": "d2c8d579c78efa451eb5098dd415d72fefe5cd6de4438c2ffb71beff3c5c348a",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2mxuymvehfunb.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 165468,
+      "sha256": "aa40d7a407ccd16cc2d8242de7e707e3c9337be1fd69cc7e850675d7b8f8c238",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 9974,
+      "sha256": "439be7f075d69bbf510ceca09cbc0856956be6f1268f40948a2566148e13de07",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1wkxhtcuz5izk.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 30963,
+      "sha256": "e8d14e57ec1801bd8c85e6fa0d1fe3ea3a154e655e9ad3b4a2e5231857a838de",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2h--6vezq-7wx.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 44934,
+      "sha256": "d45b20b803d2651c49392afe5ca01f64bad144f6021c98861a32ff6307a3cfd9",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0duozn9eutzvz.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 8364,
+      "sha256": "164252dff86997d2cab1fe49cb48fe12188af4b91bbf122e5717a55c4e40edd5",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0u3oaq-duvrr-.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 17892,
+      "sha256": "700147896c4a18e9e665693612b5159815e3fddc65f28bdd34b71b2e2a61fdff",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/3pq3sgj1r08d5.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 146331,
+      "sha256": "b0529419f6e6c83a925cc941432bbbe8ae228bcd4e59298864af50810c8a9970",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1b_dcfkici9b8.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 314,
+      "sha256": "d7648e6064d89c2f74ea737892069a03ee389ebf0770fd4baf865383813e5ab8",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0qu4_y43qb5tg.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 22860,
+      "sha256": "4be610dbd6c3be7de26e570231196680e18932f02b51e292056487ef81e4399d",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/07fmcl16f7h6m.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 106233,
+      "sha256": "25cac20d4e0dd9973990ade60e9ef72947f01e1acf6a9176526342ea8ce5de14",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/08xl37c8b6bo4.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 36750,
+      "sha256": "db2024ed304b38b58727c1148a5b6a995660f4987851d5984b3bf087bab578fb",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2jfl55mnabzca.css",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 1904,
+      "sha256": "ca2a7c1b6b1cbaec4d4330c1facdaee9825828194d33597ebc12a6d98bfdf976",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/3mvr7kstlzd5h.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 280,
+      "sha256": "d7612c9ac98bfcdf062d9d0654eafc638ac0ca2fb341f7282f8d9d4f19f67c4d",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1e-uf7qg66zdh.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 35152,
+      "sha256": "b8d30fea0c8ccb38c1a9a3ff218d787f729d197682abb4a0bf3ca39e3b0b3792",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2r5r-7ukh422u.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 314064,
+      "sha256": "e5785532260d95eeb1ba2e126317434e88977c552325985f2487e2a97b09c5ba",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2choqg9z8-br5.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 669193,
+      "sha256": "069c870e21d70e8ed90078b5310418f17b17468516917681d7bf6076a4353713",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2nydnjsi7lv4g.css",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 2050,
+      "sha256": "deb5572b212560e60a80c26636db4e632ca2cd20cd71006925bba6b536ad2983",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/21pq72njf3smn.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 435,
+      "sha256": "3f118a57f582f8743cbda5ec41a902194052e7becaf3c8c9ab8257437fef1836",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2odt0iikgahfh.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 8312,
+      "sha256": "c6c792c4b57f455208593e2fbe8e9200575d2023f3884315197fec904893daea",
+      "dynamic_import_markers": 0,
+      "vite_markers": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2qh28fs1m7yk8.css.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0k9o62posu3yx.css.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1b4hue2xgd-yh.css.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2o00lyrwnhtav.css.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/011sg-_6pc49t.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2ty0drc6ne7c7.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2mxuymvehfunb.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/turbopack-2u1d16houkiyo.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1wkxhtcuz5izk.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2h--6vezq-7wx.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0duozn9eutzvz.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0u3oaq-duvrr-.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/3pq3sgj1r08d5.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1b_dcfkici9b8.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0qu4_y43qb5tg.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/07fmcl16f7h6m.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/08xl37c8b6bo4.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2jfl55mnabzca.css.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/3mvr7kstlzd5h.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1e-uf7qg66zdh.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2r5r-7ukh422u.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2choqg9z8-br5.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0cz1d0mv5g_q7.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2nydnjsi7lv4g.css.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/21pq72njf3smn.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2odt0iikgahfh.js.map",
+      "status": 404
+    }
+  ],
+  "edges": [
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/2qh28fs1m7yk8.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/0k9o62posu3yx.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/1b4hue2xgd-yh.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/2o00lyrwnhtav.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/011sg-_6pc49t.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/2ty0drc6ne7c7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/2mxuymvehfunb.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/1wkxhtcuz5izk.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/2h--6vezq-7wx.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/0duozn9eutzvz.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/0u3oaq-duvrr-.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/3pq3sgj1r08d5.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/1b_dcfkici9b8.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/0qu4_y43qb5tg.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/07fmcl16f7h6m.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/08xl37c8b6bo4.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/2jfl55mnabzca.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/3mvr7kstlzd5h.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/1e-uf7qg66zdh.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/2r5r-7ukh422u.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/2choqg9z8-br5.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/download",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/download",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/",
+      "to": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/2qh28fs1m7yk8.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/0k9o62posu3yx.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/1b4hue2xgd-yh.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/2nydnjsi7lv4g.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/011sg-_6pc49t.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/2ty0drc6ne7c7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/2mxuymvehfunb.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/1wkxhtcuz5izk.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/2h--6vezq-7wx.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/0duozn9eutzvz.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/0u3oaq-duvrr-.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/3pq3sgj1r08d5.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/21pq72njf3smn.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/2jfl55mnabzca.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/download",
+      "to": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/2qh28fs1m7yk8.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/0k9o62posu3yx.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/1b4hue2xgd-yh.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/011sg-_6pc49t.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/2ty0drc6ne7c7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/2mxuymvehfunb.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/1wkxhtcuz5izk.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/2h--6vezq-7wx.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/0duozn9eutzvz.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/0u3oaq-duvrr-.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/3pq3sgj1r08d5.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/2odt0iikgahfh.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/2jfl55mnabzca.css",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/download",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/download",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/download",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/privacy",
+      "to": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js",
+      "kind": "html"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2qh28fs1m7yk8.css",
+      "to": "https://dawn.xyz/_next/static/chunks/2qh28fs1m7yk8.css.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/0k9o62posu3yx.css",
+      "to": "https://dawn.xyz/_next/static/chunks/0k9o62posu3yx.css.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/1b4hue2xgd-yh.css",
+      "to": "https://dawn.xyz/_next/static/chunks/1b4hue2xgd-yh.css.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2o00lyrwnhtav.css",
+      "to": "https://dawn.xyz/_next/static/chunks/2o00lyrwnhtav.css.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js",
+      "to": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/011sg-_6pc49t.js",
+      "to": "https://dawn.xyz/_next/static/chunks/011sg-_6pc49t.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2ty0drc6ne7c7.js",
+      "to": "https://dawn.xyz/_next/static/chunks/2ty0drc6ne7c7.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2mxuymvehfunb.js",
+      "to": "https://dawn.xyz/_next/static/chunks/2mxuymvehfunb.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "to": "https://dawn.xyz/_next/static/chunks/turbopack-2u1d16houkiyo.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/1wkxhtcuz5izk.js",
+      "to": "https://dawn.xyz/_next/static/chunks/1wkxhtcuz5izk.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2h--6vezq-7wx.js",
+      "to": "https://dawn.xyz/_next/static/chunks/2h--6vezq-7wx.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/0duozn9eutzvz.js",
+      "to": "https://dawn.xyz/_next/static/chunks/0duozn9eutzvz.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/0u3oaq-duvrr-.js",
+      "to": "https://dawn.xyz/_next/static/chunks/0u3oaq-duvrr-.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/3pq3sgj1r08d5.js",
+      "to": "https://dawn.xyz/_next/static/chunks/3pq3sgj1r08d5.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/1b_dcfkici9b8.js",
+      "to": "https://dawn.xyz/_next/static/chunks/1b_dcfkici9b8.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/0qu4_y43qb5tg.js",
+      "to": "https://dawn.xyz/_next/static/chunks/0qu4_y43qb5tg.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/07fmcl16f7h6m.js",
+      "to": "https://dawn.xyz/_next/static/chunks/07fmcl16f7h6m.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/08xl37c8b6bo4.js",
+      "to": "https://dawn.xyz/_next/static/chunks/08xl37c8b6bo4.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2jfl55mnabzca.css",
+      "to": "https://dawn.xyz/_next/static/chunks/2jfl55mnabzca.css.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/3mvr7kstlzd5h.js",
+      "to": "https://dawn.xyz/_next/static/chunks/3mvr7kstlzd5h.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/1e-uf7qg66zdh.js",
+      "to": "https://dawn.xyz/_next/static/chunks/1e-uf7qg66zdh.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2r5r-7ukh422u.js",
+      "to": "https://dawn.xyz/_next/static/chunks/2r5r-7ukh422u.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2choqg9z8-br5.js",
+      "to": "https://dawn.xyz/_next/static/chunks/2choqg9z8-br5.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "to": "https://dawn.xyz/_next/static/chunks/0cz1d0mv5g_q7.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2nydnjsi7lv4g.css",
+      "to": "https://dawn.xyz/_next/static/chunks/2nydnjsi7lv4g.css.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/21pq72njf3smn.js",
+      "to": "https://dawn.xyz/_next/static/chunks/21pq72njf3smn.js.map",
+      "kind": "adjacent_map_candidate"
+    },
+    {
+      "from": "https://dawn.xyz/_next/static/chunks/2odt0iikgahfh.js",
+      "to": "https://dawn.xyz/_next/static/chunks/2odt0iikgahfh.js.map",
+      "kind": "adjacent_map_candidate"
+    }
+  ],
+  "stopped_on_restriction": false,
+  "pending": 0,
+  "limit": 80
+}
