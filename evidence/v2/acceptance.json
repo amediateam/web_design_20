@@ -1,0 +1,294 @@
+{
+  "baseline": "92110d2137e7797f11a34c9d09a3eb251ccad761",
+  "testedCommit": "9a7084685f346698bdc077544dc7978237dc5361",
+  "runs": [
+    50004838862,
+    50004838977
+  ],
+  "artifacts": [
+    {
+      "id": 17091514928,
+      "name": "v2-production-metadata"
+    },
+    {
+      "id": 17092487993,
+      "name": "v2-next-test-results"
+    },
+    {
+      "id": 17092348412,
+      "name": "scaffold-build-and-lock"
+    },
+    {
+      "id": 17091504810,
+      "name": "production-discovery-metadata"
+    }
+  ],
+  "summary": {
+    "requests": 34,
+    "http200": 34,
+    "blocked": false,
+    "historicalMatches": 30,
+    "historicalCompared": 30,
+    "jsParsed": 24,
+    "cssParsed": 7,
+    "htmlParsed": 3,
+    "moduleIds": 572,
+    "factories": 586,
+    "candidateEdges": 6428,
+    "resolvedCandidateEdges": 6428,
+    "flightImports": 45,
+    "cssRules": 849,
+    "cssDeclarations": 3048,
+    "customDeclarations": 279,
+    "keyframes": 14,
+    "assetURLs": 23,
+    "errors": 0
+  },
+  "rows": [
+    {
+      "url": "https://dawn.xyz/",
+      "status": 200,
+      "historicalMatch": true,
+      "flight": 15
+    },
+    {
+      "url": "https://dawn.xyz/download",
+      "status": 200,
+      "historicalMatch": true,
+      "flight": 15
+    },
+    {
+      "url": "https://dawn.xyz/privacy",
+      "status": 200,
+      "historicalMatch": true,
+      "flight": 15
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2qh28fs1m7yk8.css",
+      "status": 200,
+      "historicalMatch": true,
+      "rules": 39
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0k9o62posu3yx.css",
+      "status": 200,
+      "historicalMatch": true,
+      "rules": 126
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1b4hue2xgd-yh.css",
+      "status": 200,
+      "historicalMatch": true,
+      "rules": 391
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2o00lyrwnhtav.css",
+      "status": 200,
+      "historicalMatch": true,
+      "rules": 235
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2jttaf83r7hx7.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 2,
+      "edges": 3
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/011sg-_6pc49t.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 38,
+      "edges": 66
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2ty0drc6ne7c7.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 25,
+      "edges": 109
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2mxuymvehfunb.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 78,
+      "edges": 268
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 0,
+      "edges": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1wkxhtcuz5izk.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 17,
+      "edges": 42
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2h--6vezq-7wx.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 23,
+      "edges": 68
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0duozn9eutzvz.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 8,
+      "edges": 33
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0u3oaq-duvrr-.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 9,
+      "edges": 44
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/3pq3sgj1r08d5.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 176,
+      "edges": 1485
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1b_dcfkici9b8.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 1,
+      "edges": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0qu4_y43qb5tg.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 22,
+      "edges": 57
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/07fmcl16f7h6m.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 28,
+      "edges": 76
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/08xl37c8b6bo4.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 8,
+      "edges": 55
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2jfl55mnabzca.css",
+      "status": 200,
+      "historicalMatch": true,
+      "rules": 19
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/3mvr7kstlzd5h.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 1,
+      "edges": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1e-uf7qg66zdh.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 5,
+      "edges": 42
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2r5r-7ukh422u.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 93,
+      "edges": 622
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2choqg9z8-br5.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 42,
+      "edges": 3339
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 0,
+      "edges": 0
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2nydnjsi7lv4g.css",
+      "status": 200,
+      "historicalMatch": true,
+      "rules": 17
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/21pq72njf3smn.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 1,
+      "edges": 3
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/2odt0iikgahfh.js",
+      "status": 200,
+      "historicalMatch": true,
+      "modules": 5,
+      "edges": 13
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/0yzuk04jldb7v.js",
+      "status": 200,
+      "historicalMatch": null,
+      "modules": 1,
+      "edges": 2
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/3ifu6q9x9c0g5.js",
+      "status": 200,
+      "historicalMatch": null,
+      "modules": 1,
+      "edges": 1
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/051oo812l9mca.js",
+      "status": 200,
+      "historicalMatch": null,
+      "modules": 2,
+      "edges": 100
+    },
+    {
+      "url": "https://dawn.xyz/_next/static/chunks/1hvkozkx6joq2.css",
+      "status": 200,
+      "historicalMatch": null,
+      "rules": 22
+    }
+  ],
+  "acceptance": {
+    "historicalBlobs": "25/25",
+    "historicalUnit": "2/2",
+    "historicalBrowser": "4/4",
+    "nextUnit": "7/7",
+    "nextBrowser": "12/12",
+    "nextStaticGeneration": "5/5",
+    "labNextVersion": "16.5.3",
+    "originalSource": "HOLD",
+    "runtimeParity": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "notes": [
+    "Derived from actual workflow logs. Full factory and CSS metadata in artifact 17091514928; not copied into git.",
+    "Factories count includes ID aliases; candidate edge occurrences not deduplicated or runtime-proven.",
+    "45 Flight imports are row occurrences across three pages, not necessarily unique client modules."
+  ]
+}
