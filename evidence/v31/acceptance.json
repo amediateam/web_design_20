@@ -1,0 +1,1500 @@
+{
+  "baseline": "feb29ebe3600e1bdba383f026d0b896f7bd51f85",
+  "testedCommits": [
+    "f475e3c97005dc2b420b1d577dee8f4453fa068b",
+    "6ccc356cd56d573fe46bc39428354c33ba49c023"
+  ],
+  "runs": {
+    "initial": 50024760287,
+    "oracle": 50025244210,
+    "v1": 50024760566,
+    "v2": 50024760316,
+    "v3": 50024760368
+  },
+  "artifacts": [
+    17102605952,
+    17102801030
+  ],
+  "flight": {
+    "summary": {
+      "blocked": false,
+      "requests": 3,
+      "historicalMatches": 3,
+      "streamMatches": 3,
+      "imports": 45,
+      "legacy": 45,
+      "legacyMatched": 45,
+      "completeStreams": 3,
+      "trees": 0,
+      "uniqueIds": 16
+    },
+    "rows": [
+      {
+        "path": "/",
+        "status": 200,
+        "historicalMatch": true,
+        "flight": {
+          "bytes": 12060,
+          "sha256": "6df33b9bd27c5469986203e3a94b2c13ffc1bf3594308dee3443025f46f4d12f",
+          "parts": 1,
+          "types": {
+            "0": 1,
+            "1": 1
+          },
+          "parseErrors": [],
+          "strictStop": {
+            "offset": 251,
+            "kind": "row-header",
+            "emptyIdColon": true,
+            "byteClass": "colon"
+          },
+          "strictRows": 7,
+          "consumed": 12060,
+          "framingError": null,
+          "tags": {
+            "model": 25,
+            "I": 15,
+            "H": 11,
+            "T": 1
+          },
+          "rows": 52,
+          "imports": [
+            {
+              "row": "5",
+              "moduleId": "48182",
+              "export": "default",
+              "chunkCount": 2
+            },
+            {
+              "row": "6",
+              "moduleId": "33918",
+              "export": "default",
+              "chunkCount": 2
+            },
+            {
+              "row": "d",
+              "moduleId": "63491",
+              "export": "default",
+              "chunkCount": 3
+            },
+            {
+              "row": "11",
+              "moduleId": "36783",
+              "export": "default",
+              "chunkCount": 2
+            },
+            {
+              "row": "14",
+              "moduleId": "36852",
+              "export": "default",
+              "chunkCount": 4
+            },
+            {
+              "row": "15",
+              "moduleId": "59313",
+              "export": "default",
+              "chunkCount": 4
+            },
+            {
+              "row": "16",
+              "moduleId": "7457",
+              "export": "RestingLogo",
+              "chunkCount": 4
+            },
+            {
+              "row": "17",
+              "moduleId": "89507",
+              "export": "default",
+              "chunkCount": 4
+            },
+            {
+              "row": "18",
+              "moduleId": "67913",
+              "export": null,
+              "chunkCount": 4
+            },
+            {
+              "row": "1d",
+              "moduleId": "25970",
+              "export": "default",
+              "chunkCount": 7
+            },
+            {
+              "row": "1e",
+              "moduleId": "13642",
+              "export": "default",
+              "chunkCount": 7
+            },
+            {
+              "row": "1f",
+              "moduleId": "47112",
+              "export": "OutletBoundary",
+              "chunkCount": 2
+            },
+            {
+              "row": "23",
+              "moduleId": "47112",
+              "export": "$22",
+              "chunkCount": 2
+            },
+            {
+              "row": "26",
+              "moduleId": "47112",
+              "export": "$25",
+              "chunkCount": 2
+            },
+            {
+              "row": "28",
+              "moduleId": "40884",
+              "export": "IconMark",
+              "chunkCount": 2
+            }
+          ],
+          "legacyImports": 15,
+          "legacyMatched": 15,
+          "trees": [],
+          "references": [
+            "a",
+            "5",
+            "6",
+            "7",
+            "8",
+            "b",
+            "e",
+            "f",
+            "10",
+            "11",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "1d",
+            "1e",
+            "1f",
+            "23",
+            "24",
+            "26",
+            "27",
+            "28"
+          ],
+          "badJSON": []
+        },
+        "v3StreamMatch": true
+      },
+      {
+        "path": "/download",
+        "status": 200,
+        "historicalMatch": true,
+        "flight": {
+          "bytes": 12316,
+          "sha256": "d745694d35eeecbbb044c6f7c4cf5b7abe7ad0f52a98356839ec083435537efa",
+          "parts": 1,
+          "types": {
+            "0": 1,
+            "1": 1
+          },
+          "parseErrors": [],
+          "strictStop": {
+            "offset": 252,
+            "kind": "row-header",
+            "emptyIdColon": true,
+            "byteClass": "colon"
+          },
+          "strictRows": 7,
+          "consumed": 12316,
+          "framingError": null,
+          "tags": {
+            "model": 25,
+            "I": 15,
+            "H": 9,
+            "T": 1,
+            "X": 1,
+            "C": 1
+          },
+          "rows": 52,
+          "imports": [
+            {
+              "row": "5",
+              "moduleId": "48182",
+              "export": "default",
+              "chunkCount": 2
+            },
+            {
+              "row": "6",
+              "moduleId": "33918",
+              "export": "default",
+              "chunkCount": 2
+            },
+            {
+              "row": "10",
+              "moduleId": "63491",
+              "export": "default",
+              "chunkCount": 3
+            },
+            {
+              "row": "14",
+              "moduleId": "36783",
+              "export": "default",
+              "chunkCount": 2
+            },
+            {
+              "row": "17",
+              "moduleId": "36852",
+              "export": "default",
+              "chunkCount": 4
+            },
+            {
+              "row": "18",
+              "moduleId": "59313",
+              "export": "default",
+              "chunkCount": 4
+            },
+            {
+              "row": "19",
+              "moduleId": "7457",
+              "export": "RestingLogo",
+              "chunkCount": 4
+            },
+            {
+              "row": "1a",
+              "moduleId": "89507",
+              "export": "default",
+              "chunkCount": 4
+            },
+            {
+              "row": "1c",
+              "moduleId": "67913",
+              "export": null,
+              "chunkCount": 3
+            },
+            {
+              "row": "1e",
+              "moduleId": "47112",
+              "export": "OutletBoundary",
+              "chunkCount": 2
+            },
+            {
+              "row": "22",
+              "moduleId": "47112",
+              "export": "$21",
+              "chunkCount": 2
+            },
+            {
+              "row": "25",
+              "moduleId": "47112",
+              "export": "$24",
+              "chunkCount": 2
+            },
+            {
+              "row": "27",
+              "moduleId": "54740",
+              "export": "default",
+              "chunkCount": 3
+            },
+            {
+              "row": "28",
+              "moduleId": "26170",
+              "export": "QrCode",
+              "chunkCount": 3
+            },
+            {
+              "row": "29",
+              "moduleId": "40884",
+              "export": "IconMark",
+              "chunkCount": 2
+            }
+          ],
+          "legacyImports": 15,
+          "legacyMatched": 15,
+          "trees": [],
+          "references": [
+            "d",
+            "a",
+            "5",
+            "6",
+            "7",
+            "8",
+            "e",
+            "11",
+            "12",
+            "13",
+            "14",
+            "17",
+            "18",
+            "19",
+            "1a",
+            "1c",
+            "1d",
+            "1e",
+            "22",
+            "23",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29"
+          ],
+          "badJSON": []
+        },
+        "v3StreamMatch": true
+      },
+      {
+        "path": "/privacy",
+        "status": 200,
+        "historicalMatch": true,
+        "flight": {
+          "bytes": 53803,
+          "sha256": "1b282fd6aa8fa28c95e08c0adf7412c3c5d9cd0b15d00875235e5b2f70c7d334",
+          "parts": 1,
+          "types": {
+            "0": 1,
+            "1": 1
+          },
+          "parseErrors": [],
+          "strictStop": {
+            "offset": 252,
+            "kind": "row-header",
+            "emptyIdColon": true,
+            "byteClass": "colon"
+          },
+          "strictRows": 7,
+          "consumed": 53803,
+          "framingError": null,
+          "tags": {
+            "model": 27,
+            "I": 15,
+            "H": 7,
+            "T": 2,
+            "X": 1,
+            "C": 1
+          },
+          "rows": 53,
+          "imports": [
+            {
+              "row": "5",
+              "moduleId": "48182",
+              "export": "default",
+              "chunkCount": 2
+            },
+            {
+              "row": "6",
+              "moduleId": "33918",
+              "export": "default",
+              "chunkCount": 2
+            },
+            {
+              "row": "10",
+              "moduleId": "63491",
+              "export": "default",
+              "chunkCount": 3
+            },
+            {
+              "row": "14",
+              "moduleId": "36783",
+              "export": "default",
+              "chunkCount": 2
+            },
+            {
+              "row": "17",
+              "moduleId": "36852",
+              "export": "default",
+              "chunkCount": 4
+            },
+            {
+              "row": "18",
+              "moduleId": "59313",
+              "export": "default",
+              "chunkCount": 4
+            },
+            {
+              "row": "19",
+              "moduleId": "7457",
+              "export": "RestingLogo",
+              "chunkCount": 4
+            },
+            {
+              "row": "1a",
+              "moduleId": "89507",
+              "export": "default",
+              "chunkCount": 4
+            },
+            {
+              "row": "1b",
+              "moduleId": "67913",
+              "export": null,
+              "chunkCount": 4
+            },
+            {
+              "row": "1d",
+              "moduleId": "6465",
+              "export": "default",
+              "chunkCount": 3
+            },
+            {
+              "row": "23",
+              "moduleId": "47112",
+              "export": "$22",
+              "chunkCount": 2
+            },
+            {
+              "row": "26",
+              "moduleId": "47112",
+              "export": "$25",
+              "chunkCount": 2
+            },
+            {
+              "row": "29",
+              "moduleId": "13642",
+              "export": "default",
+              "chunkCount": 3
+            },
+            {
+              "row": "2a",
+              "moduleId": "47112",
+              "export": "OutletBoundary",
+              "chunkCount": 2
+            },
+            {
+              "row": "2c",
+              "moduleId": "40884",
+              "export": "IconMark",
+              "chunkCount": 2
+            }
+          ],
+          "legacyImports": 15,
+          "legacyMatched": 15,
+          "trees": [],
+          "references": [
+            "d",
+            "a",
+            "5",
+            "6",
+            "7",
+            "8",
+            "e",
+            "11",
+            "12",
+            "13",
+            "14",
+            "17",
+            "18",
+            "19",
+            "1a",
+            "1b",
+            "1d",
+            "1f",
+            "20",
+            "21",
+            "23",
+            "24",
+            "26",
+            "28",
+            "29",
+            "2a",
+            "2c"
+          ],
+          "badJSON": []
+        },
+        "v3StreamMatch": true
+      }
+    ]
+  },
+  "initial": {
+    "summary": {
+      "blocked": false,
+      "measured": 12,
+      "controlMean": 38.33231998782278,
+      "results": [
+        {
+          "name": "neutral",
+          "mean": 40.34490134525322,
+          "complete": 12,
+          "improved": 0,
+          "regressed": 4
+        },
+        {
+          "name": "compact",
+          "mean": 38.303563934158895,
+          "complete": 12,
+          "improved": 1,
+          "regressed": 1
+        },
+        {
+          "name": "combined",
+          "mean": 40.438277819318635,
+          "complete": 12,
+          "improved": 0,
+          "regressed": 4
+        }
+      ],
+      "selected": null,
+      "errors": 0
+    },
+    "rows": [
+      {
+        "path": "/",
+        "width": 1440,
+        "height": 900,
+        "candidates": {
+          "neutral": 44.6137466563786,
+          "compact": 36.46962602880659,
+          "combined": 44.6137466563786
+        },
+        "control": 36.46962602880659
+      },
+      {
+        "path": "/download",
+        "width": 1440,
+        "height": 900,
+        "candidates": {
+          "neutral": 16.33945601851852,
+          "compact": 16.33945601851852,
+          "combined": 16.33945601851852
+        },
+        "control": 16.33945601851852
+      },
+      {
+        "path": "/privacy",
+        "width": 1440,
+        "height": 900,
+        "candidates": {
+          "neutral": 25.692099022633744,
+          "compact": 25.692099022633744,
+          "combined": 25.692099022633744
+        },
+        "control": 25.692099022633744
+      },
+      {
+        "path": "/",
+        "width": 768,
+        "height": 1024,
+        "candidates": {
+          "neutral": 48.120247734917534,
+          "compact": 42.113252851698135,
+          "combined": 48.120247734917534
+        },
+        "control": 42.113252851698135
+      },
+      {
+        "path": "/download",
+        "width": 768,
+        "height": 1024,
+        "candidates": {
+          "neutral": 23.01641379462348,
+          "compact": 23.01641379462348,
+          "combined": 23.01641379462348
+        },
+        "control": 23.01641379462348
+      },
+      {
+        "path": "/privacy",
+        "width": 768,
+        "height": 1024,
+        "candidates": {
+          "neutral": 34.4031728108724,
+          "compact": 34.4031728108724,
+          "combined": 34.4031728108724
+        },
+        "control": 34.4031728108724
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "height": 844,
+        "candidates": {
+          "neutral": 59.1990541580589,
+          "compact": 55.87393770000405,
+          "combined": 61.77173107303439
+        },
+        "control": 54.17163385587556
+      },
+      {
+        "path": "/download",
+        "width": 390,
+        "height": 844,
+        "candidates": {
+          "neutral": 36.1865313727873,
+          "compact": 36.1865313727873,
+          "combined": 36.1865313727873
+        },
+        "control": 36.1865313727873
+      },
+      {
+        "path": "/privacy",
+        "width": 390,
+        "height": 844,
+        "candidates": {
+          "neutral": 38.29687284805768,
+          "compact": 38.29687284805768,
+          "combined": 38.29687284805768
+        },
+        "control": 38.29687284805768
+      },
+      {
+        "path": "/",
+        "width": 320,
+        "height": 700,
+        "candidates": {
+          "neutral": 65.52913392857143,
+          "compact": 58.509316964285716,
+          "combined": 64.07697470238095
+        },
+        "control": 60.556693452380955
+      },
+      {
+        "path": "/download",
+        "width": 320,
+        "height": 700,
+        "candidates": {
+          "neutral": 49.65695089285714,
+          "compact": 49.65695089285714,
+          "combined": 49.65695089285714
+        },
+        "control": 49.65695089285714
+      },
+      {
+        "path": "/privacy",
+        "width": 320,
+        "height": 700,
+        "candidates": {
+          "neutral": 43.0851369047619,
+          "compact": 43.0851369047619,
+          "combined": 43.0851369047619
+        },
+        "control": 43.0851369047619
+      }
+    ]
+  },
+  "measured": {
+    "summary": {
+      "blocked": false,
+      "measured": 12,
+      "controlMean": 38.33231998782278,
+      "results": [
+        {
+          "name": "canvas",
+          "mean": 37.82763066300782,
+          "complete": 12,
+          "improved": 4,
+          "regressed": 0
+        },
+        {
+          "name": "serif",
+          "mean": 38.12079563051814,
+          "complete": 12,
+          "improved": 2,
+          "regressed": 0
+        },
+        {
+          "name": "geometry",
+          "mean": 38.54382373021323,
+          "complete": 12,
+          "improved": 1,
+          "regressed": 1
+        },
+        {
+          "name": "canvas-serif",
+          "mean": 37.60541238168819,
+          "complete": 12,
+          "improved": 4,
+          "regressed": 0
+        },
+        {
+          "name": "canvas-geometry",
+          "mean": 38.05236637662745,
+          "complete": 12,
+          "improved": 3,
+          "regressed": 1
+        },
+        {
+          "name": "geometry-serif",
+          "mean": 38.31854213225561,
+          "complete": 12,
+          "improved": 1,
+          "regressed": 1
+        }
+      ],
+      "selected": "canvas-serif",
+      "errors": 0
+    },
+    "rows": [
+      {
+        "path": "/",
+        "width": 1440,
+        "height": 900,
+        "candidates": {
+          "canvas": 34.48088477366255,
+          "serif": 36.46962602880659,
+          "geometry": 36.46962602880659,
+          "canvas-serif": 34.48088477366255,
+          "canvas-geometry": 34.48088477366255,
+          "geometry-serif": 36.46962602880659
+        },
+        "control": 36.46962602880659
+      },
+      {
+        "path": "/download",
+        "width": 1440,
+        "height": 900,
+        "candidates": {
+          "canvas": 16.33945601851852,
+          "serif": 16.33945601851852,
+          "geometry": 16.33945601851852,
+          "canvas-serif": 16.33945601851852,
+          "canvas-geometry": 16.33945601851852,
+          "geometry-serif": 16.33945601851852
+        },
+        "control": 16.33945601851852
+      },
+      {
+        "path": "/privacy",
+        "width": 1440,
+        "height": 900,
+        "candidates": {
+          "canvas": 25.692099022633744,
+          "serif": 25.692099022633744,
+          "geometry": 25.692099022633744,
+          "canvas-serif": 25.692099022633744,
+          "canvas-geometry": 25.692099022633744,
+          "geometry-serif": 25.692099022633744
+        },
+        "control": 25.692099022633744
+      },
+      {
+        "path": "/",
+        "width": 768,
+        "height": 1024,
+        "candidates": {
+          "canvas": 40.423252529568146,
+          "serif": 42.113252851698135,
+          "geometry": 42.113252851698135,
+          "canvas-serif": 40.423252529568146,
+          "canvas-geometry": 40.423252529568146,
+          "geometry-serif": 42.113252851698135
+        },
+        "control": 42.113252851698135
+      },
+      {
+        "path": "/download",
+        "width": 768,
+        "height": 1024,
+        "candidates": {
+          "canvas": 23.01641379462348,
+          "serif": 23.01641379462348,
+          "geometry": 23.01641379462348,
+          "canvas-serif": 23.01641379462348,
+          "canvas-geometry": 23.01641379462348,
+          "geometry-serif": 23.01641379462348
+        },
+        "control": 23.01641379462348
+      },
+      {
+        "path": "/privacy",
+        "width": 768,
+        "height": 1024,
+        "candidates": {
+          "canvas": 34.4031728108724,
+          "serif": 34.4031728108724,
+          "geometry": 34.4031728108724,
+          "canvas-serif": 34.4031728108724,
+          "canvas-geometry": 34.4031728108724,
+          "geometry-serif": 34.4031728108724
+        },
+        "control": 34.4031728108724
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "height": 844,
+        "candidates": {
+          "canvas": 52.91529549965569,
+          "serif": 52.9272076396484,
+          "geometry": 57.7748632883704,
+          "canvas-serif": 51.61564487382023,
+          "canvas-geometry": 56.677512455948474,
+          "geometry-serif": 57.407016850974195
+        },
+        "control": 54.17163385587556
+      },
+      {
+        "path": "/download",
+        "width": 390,
+        "height": 844,
+        "candidates": {
+          "canvas": 36.1865313727873,
+          "serif": 36.1865313727873,
+          "geometry": 36.1865313727873,
+          "canvas-serif": 36.1865313727873,
+          "canvas-geometry": 36.1865313727873,
+          "geometry-serif": 36.1865313727873
+        },
+        "control": 36.1865313727873
+      },
+      {
+        "path": "/privacy",
+        "width": 390,
+        "height": 844,
+        "candidates": {
+          "canvas": 38.29687284805768,
+          "serif": 38.29687284805768,
+          "geometry": 38.29687284805768,
+          "canvas-serif": 38.29687284805768,
+          "canvas-geometry": 38.29687284805768,
+          "geometry-serif": 38.29687284805768
+        },
+        "control": 38.29687284805768
+      },
+      {
+        "path": "/",
+        "width": 320,
+        "height": 700,
+        "candidates": {
+          "canvas": 59.43550148809524,
+          "serif": 59.26282738095238,
+          "geometry": 59.49150892857143,
+          "canvas-serif": 58.068532738095236,
+          "canvas-geometry": 58.370113095238096,
+          "geometry-serif": 57.15597619047619
+        },
+        "control": 60.556693452380955
+      },
+      {
+        "path": "/download",
+        "width": 320,
+        "height": 700,
+        "candidates": {
+          "canvas": 49.65695089285714,
+          "serif": 49.65695089285714,
+          "geometry": 49.65695089285714,
+          "canvas-serif": 49.65695089285714,
+          "canvas-geometry": 49.65695089285714,
+          "geometry-serif": 49.65695089285714
+        },
+        "control": 49.65695089285714
+      },
+      {
+        "path": "/privacy",
+        "width": 320,
+        "height": 700,
+        "candidates": {
+          "canvas": 43.0851369047619,
+          "serif": 43.0851369047619,
+          "geometry": 43.0851369047619,
+          "canvas-serif": 43.0851369047619,
+          "canvas-geometry": 43.0851369047619,
+          "geometry-serif": 43.0851369047619
+        },
+        "control": 43.0851369047619
+      }
+    ]
+  },
+  "route": {
+    "blocked": false,
+    "rows": [
+      {
+        "path": "/",
+        "status": 200,
+        "rootShape": {
+          "keys": [
+            "P",
+            "c",
+            "q",
+            "i",
+            "t",
+            "m",
+            "G",
+            "S",
+            "r",
+            "s",
+            "a",
+            "l",
+            "p",
+            "d",
+            "b"
+          ],
+          "values": {
+            "c": {
+              "array": 2,
+              "first": [
+                "",
+                ""
+              ]
+            }
+          }
+        },
+        "trees": [],
+        "modelCount": 25,
+        "framingError": null
+      },
+      {
+        "path": "/download",
+        "status": 200,
+        "rootShape": {
+          "keys": [
+            "P",
+            "c",
+            "q",
+            "i",
+            "t",
+            "m",
+            "G",
+            "S",
+            "r",
+            "s",
+            "a",
+            "l",
+            "p",
+            "d",
+            "b"
+          ],
+          "values": {
+            "c": {
+              "array": 2,
+              "first": [
+                "",
+                "download"
+              ]
+            }
+          }
+        },
+        "trees": [],
+        "modelCount": 25,
+        "framingError": null
+      },
+      {
+        "path": "/privacy",
+        "status": 200,
+        "rootShape": {
+          "keys": [
+            "P",
+            "c",
+            "q",
+            "i",
+            "t",
+            "m",
+            "G",
+            "S",
+            "r",
+            "s",
+            "a",
+            "l",
+            "p",
+            "d",
+            "b"
+          ],
+          "values": {
+            "c": {
+              "array": 2,
+              "first": [
+                "",
+                "privacy"
+              ]
+            }
+          }
+        },
+        "trees": [],
+        "modelCount": 27,
+        "framingError": null
+      }
+    ]
+  },
+  "oracle": [
+    {
+      "width": 390,
+      "production": {
+        "h1": [
+          {
+            "x": 20,
+            "y": 100,
+            "w": 350,
+            "h": 124.3125,
+            "textW": 350,
+            "textH": 141.796875,
+            "font": "\"Exposure -20\", \"Exposure Fallback\", serif",
+            "size": "52px",
+            "weight": "400",
+            "line": "50.96px",
+            "spacing": "-2.34px",
+            "color": "rgb(13, 13, 13)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "position": "static",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        ],
+        "header": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 64,
+            "textW": 390,
+            "textH": 80,
+            "font": "SuisseIntl-Book, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "spacing": "normal",
+            "color": "rgb(10, 10, 10)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "position": "sticky",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        ],
+        "phone": {
+          "w": 1080,
+          "h": 2208,
+          "box": {
+            "x": 52.805198669433594,
+            "y": 570.739990234375,
+            "w": 284.58062744140625,
+            "h": 580.517333984375,
+            "textW": 0,
+            "textH": 0,
+            "font": "\"Suisse Intl\", sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "spacing": "normal",
+            "color": "rgb(13, 13, 13)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "position": "absolute",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        },
+        "body": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 6833.09375,
+            "textW": 1618,
+            "textH": 6833.09375,
+            "font": "SuisseIntl-Book, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "spacing": "normal",
+            "color": "rgb(10, 10, 10)",
+            "background": "rgb(242, 241, 239)",
+            "display": "block",
+            "position": "static",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        ],
+        "fonts": [
+          {
+            "family": "SuisseIntl-Regular",
+            "status": "loaded",
+            "weight": "normal"
+          },
+          {
+            "family": "SuisseIntl-Book",
+            "status": "loaded",
+            "weight": "normal"
+          },
+          {
+            "family": "SuisseIntl-Medium",
+            "status": "loaded",
+            "weight": "normal"
+          },
+          {
+            "family": "SuisseIntl-Bold",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "SuisseIntlMono-Regular",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Exposure-20",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Exposure-30",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Exposure-40",
+            "status": "loaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Suisse Intl",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Suisse Intl",
+            "status": "unloaded",
+            "weight": "400"
+          },
+          {
+            "family": "Suisse Intl",
+            "status": "loaded",
+            "weight": "500"
+          },
+          {
+            "family": "Suisse Intl",
+            "status": "unloaded",
+            "weight": "500"
+          },
+          {
+            "family": "Exposure",
+            "status": "unloaded",
+            "weight": "300"
+          },
+          {
+            "family": "Exposure -20",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Exposure -20",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Exposure Fallback",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Exposure Fallback",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Suisse Fallback",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Exposure -10",
+            "status": "unloaded",
+            "weight": "400"
+          },
+          {
+            "family": "Exposure -10",
+            "status": "unloaded",
+            "weight": "400"
+          },
+          {
+            "family": "Exposure Variable",
+            "status": "loaded",
+            "weight": "400"
+          }
+        ]
+      },
+      "control": {
+        "h1": [
+          {
+            "x": 27.296875,
+            "y": 179.484375,
+            "w": 335.40625,
+            "h": 80,
+            "textW": 317.359375,
+            "textH": 86,
+            "font": "system-ui, sans-serif",
+            "size": "40px",
+            "weight": "700",
+            "line": "40px",
+            "spacing": "-2.4px",
+            "color": "rgb(23, 30, 39)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "position": "static",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        ],
+        "header": [
+          {
+            "x": 0,
+            "y": 30,
+            "w": 390,
+            "h": 75,
+            "textW": 358,
+            "textH": 43,
+            "font": "system-ui, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "normal",
+            "spacing": "normal",
+            "color": "rgb(23, 30, 39)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "position": "static",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "production": {
+        "h1": [
+          {
+            "x": 20,
+            "y": 100,
+            "w": 280,
+            "h": 124.3125,
+            "textW": 280,
+            "textH": 141.796875,
+            "font": "\"Exposure -20\", \"Exposure Fallback\", serif",
+            "size": "52px",
+            "weight": "400",
+            "line": "50.96px",
+            "spacing": "-2.34px",
+            "color": "rgb(13, 13, 13)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "position": "static",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        ],
+        "header": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 64,
+            "textW": 320,
+            "textH": 80,
+            "font": "SuisseIntl-Book, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "spacing": "normal",
+            "color": "rgb(10, 10, 10)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "position": "sticky",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        ],
+        "phone": {
+          "w": 1080,
+          "h": 2208,
+          "box": {
+            "x": 54.25693893432617,
+            "y": 593.6452026367188,
+            "w": 211.62416076660156,
+            "h": 431.69305419921875,
+            "textW": 0,
+            "textH": 0,
+            "font": "\"Suisse Intl\", sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "spacing": "normal",
+            "color": "rgb(13, 13, 13)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "position": "absolute",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        },
+        "body": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 6134.25,
+            "textW": 1618,
+            "textH": 6134.25,
+            "font": "SuisseIntl-Book, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "spacing": "normal",
+            "color": "rgb(10, 10, 10)",
+            "background": "rgb(242, 241, 239)",
+            "display": "block",
+            "position": "static",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        ],
+        "fonts": [
+          {
+            "family": "SuisseIntl-Regular",
+            "status": "loaded",
+            "weight": "normal"
+          },
+          {
+            "family": "SuisseIntl-Book",
+            "status": "loaded",
+            "weight": "normal"
+          },
+          {
+            "family": "SuisseIntl-Medium",
+            "status": "loaded",
+            "weight": "normal"
+          },
+          {
+            "family": "SuisseIntl-Bold",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "SuisseIntlMono-Regular",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Exposure-20",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Exposure-30",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Exposure-40",
+            "status": "loaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Suisse Intl",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Suisse Intl",
+            "status": "unloaded",
+            "weight": "400"
+          },
+          {
+            "family": "Suisse Intl",
+            "status": "loaded",
+            "weight": "500"
+          },
+          {
+            "family": "Suisse Intl",
+            "status": "unloaded",
+            "weight": "500"
+          },
+          {
+            "family": "Exposure",
+            "status": "unloaded",
+            "weight": "300"
+          },
+          {
+            "family": "Exposure -20",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Exposure -20",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Exposure Fallback",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Exposure Fallback",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Suisse Fallback",
+            "status": "unloaded",
+            "weight": "normal"
+          },
+          {
+            "family": "Exposure -10",
+            "status": "unloaded",
+            "weight": "400"
+          },
+          {
+            "family": "Exposure -10",
+            "status": "unloaded",
+            "weight": "400"
+          },
+          {
+            "family": "Exposure Variable",
+            "status": "loaded",
+            "weight": "400"
+          }
+        ]
+      },
+      "control": {
+        "h1": [
+          {
+            "x": 24,
+            "y": 209.1875,
+            "w": 272,
+            "h": 80,
+            "textW": 248.4375,
+            "textH": 86,
+            "font": "system-ui, sans-serif",
+            "size": "40px",
+            "weight": "700",
+            "line": "40px",
+            "spacing": "-2.4px",
+            "color": "rgb(23, 30, 39)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "position": "static",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        ],
+        "header": [
+          {
+            "x": 0,
+            "y": 44,
+            "w": 320,
+            "h": 94,
+            "textW": 288,
+            "textH": 62,
+            "font": "system-ui, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "normal",
+            "spacing": "normal",
+            "color": "rgb(23, 30, 39)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "position": "static",
+            "transform": "none",
+            "borderRadius": "0px"
+          }
+        ]
+      }
+    }
+  ],
+  "acceptance": {
+    "historicalFiles": "76/76",
+    "unit": "23/23",
+    "browserBaseline": "28/28",
+    "v31Browser": "12/12",
+    "framing": "PASS for observed 3 streams",
+    "routeTree": "HOLD",
+    "candidate": "canvas-serif; measured injection acceptance only; built preview pending",
+    "pixelPerfect": "HOLD",
+    "motion": "HOLD",
+    "assets": "HOLD"
+  }
+}

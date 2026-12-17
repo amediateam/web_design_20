@@ -1,0 +1,48 @@
+name: DAWN V3.1 preview acceptance
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: next-v3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: node --test v31/flight.test.mjs
+      - run: npm run build
+      - run: node v31/materialize-preview.mjs
+      - run: |
+          cd .audit-output/preview-v31
+          npm ci --no-audit --no-fund
+          npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          cd .audit-output/preview-v31
+          npm run test:browser
+      - run: node v31/flight-audit.mjs
+      - run: node v31/route-t-diagnostic.mjs
+      - run: |
+          npm run start -- --port 4175 > /tmp/v31-control.log 2>&1 &
+          (cd .audit-output/preview-v31 && npm run start -- --port 4176) > /tmp/v31-preview.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4175/ >/dev/null && curl -fsS http://127.0.0.1:4176/ >/dev/null && break; sleep 1; done
+          node v31/preview-compare.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v31-preview-acceptance
+          path: |
+            next-v3/.audit-output/v31-*.json
+            next-v3/.audit-output/preview-v31/test-results/
+          include-hidden-files: true

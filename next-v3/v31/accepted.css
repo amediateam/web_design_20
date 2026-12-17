@@ -1,0 +1,4 @@
+/* V3.1: locally measured canvas-serif candidate. Georgia is a fallback, not Exposure. Home-only. */
+:root:has(.hero){background:#f2f1ef}
+.hero{background:#f2f1ef}
+@media(max-width:700px){.hero h1{font-family:Georgia,serif;font-size:52px;font-weight:400;line-height:.98;letter-spacing:-2.34px;color:#0d0d0d}}
