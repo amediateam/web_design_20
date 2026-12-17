@@ -1,0 +1,1177 @@
+{
+  "baseline": "f2f95a16365a74af5135cbcd9762301b9608d9af",
+  "testedCommits": [
+    "57635d5f2332565cb5f16ae39753e955e4d214aa",
+    "ccde1bd1f5f98e23d34469925e623826252d12b1"
+  ],
+  "runs": {
+    "failedFixture": 50031982465,
+    "first": 50032101484,
+    "second": 50032714595,
+    "regressions": [
+      50031982572,
+      50031982570,
+      50031982462,
+      50031982522,
+      50031982460,
+      50031982437
+    ]
+  },
+  "artifacts": [
+    17103254891,
+    17105377938
+  ],
+  "firstPass": "evidence/v33/first-pass.json",
+  "leaf": {
+    "summary": {
+      "blocked": false,
+      "streams": 3,
+      "frames": 157,
+      "bytes": 78179,
+      "imports": 45,
+      "strictNodes": 4,
+      "observedNodes": 8,
+      "leafObservations": 3,
+      "matchedBindings": 47,
+      "packageCandidates": 0,
+      "errors": 0
+    },
+    "rows": [
+      {
+        "path": "/",
+        "canonical": [
+          "",
+          ""
+        ],
+        "nodes": [
+          {
+            "path": [
+              "t",
+              "t"
+            ],
+            "segment": "",
+            "fields": [
+              "s",
+              "h",
+              "d",
+              "c"
+            ],
+            "head": {
+              "kind": "number",
+              "value": 528
+            },
+            "data": {
+              "kind": "object",
+              "keys": [
+                "r",
+                "p",
+                "v"
+              ]
+            },
+            "children": {
+              "kind": "object",
+              "keys": [
+                "children"
+              ]
+            },
+            "childrenType": "map",
+            "strict": true
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children"
+            ],
+            "segment": "__PAGE__",
+            "fields": [
+              "s",
+              "h",
+              "d"
+            ],
+            "head": {
+              "kind": "number",
+              "value": 512
+            },
+            "data": {
+              "kind": "object",
+              "keys": [
+                "r",
+                "p",
+                "v"
+              ]
+            },
+            "children": {
+              "kind": "undefined"
+            },
+            "childrenType": "direct",
+            "strict": false
+          }
+        ],
+        "leaves": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children"
+            ],
+            "type": "no-child-map",
+            "shape": {
+              "kind": "object",
+              "keys": [
+                "s",
+                "h",
+                "d"
+              ]
+            },
+            "fields": [
+              "s",
+              "h",
+              "d"
+            ]
+          }
+        ],
+        "refs": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c"
+            ],
+            "kind": "Q",
+            "row": "9",
+            "targetTag": "model",
+            "propertyDepth": 0
+          }
+        ],
+        "issues": []
+      },
+      {
+        "path": "/download",
+        "canonical": [
+          "",
+          "download"
+        ],
+        "nodes": [
+          {
+            "path": [
+              "t",
+              "t"
+            ],
+            "segment": "",
+            "fields": [
+              "s",
+              "h",
+              "d",
+              "c"
+            ],
+            "head": {
+              "kind": "number",
+              "value": 16
+            },
+            "data": {
+              "kind": "object",
+              "keys": [
+                "r",
+                "p",
+                "v"
+              ]
+            },
+            "children": {
+              "kind": "object",
+              "keys": [
+                "children"
+              ]
+            },
+            "childrenType": "map",
+            "strict": true
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children"
+            ],
+            "segment": "download",
+            "fields": [
+              "s",
+              "d",
+              "c"
+            ],
+            "head": {
+              "kind": "undefined"
+            },
+            "data": {
+              "kind": "object",
+              "keys": [
+                "r",
+                "p",
+                "v"
+              ]
+            },
+            "children": {
+              "kind": "object",
+              "keys": [
+                "children"
+              ]
+            },
+            "childrenType": "map",
+            "strict": false
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children",
+              "c",
+              "children"
+            ],
+            "segment": "__PAGE__",
+            "fields": [
+              "s",
+              "d"
+            ],
+            "head": {
+              "kind": "undefined"
+            },
+            "data": {
+              "kind": "object",
+              "keys": [
+                "r",
+                "p",
+                "v"
+              ]
+            },
+            "children": {
+              "kind": "undefined"
+            },
+            "childrenType": "direct",
+            "strict": false
+          }
+        ],
+        "leaves": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children",
+              "c",
+              "children"
+            ],
+            "type": "no-child-map",
+            "shape": {
+              "kind": "object",
+              "keys": [
+                "s",
+                "d"
+              ]
+            },
+            "fields": [
+              "s",
+              "d"
+            ]
+          }
+        ],
+        "refs": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c"
+            ],
+            "kind": "Q",
+            "row": "9",
+            "targetTag": "model",
+            "propertyDepth": 0
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children",
+              "c"
+            ],
+            "kind": "Q",
+            "row": "c",
+            "targetTag": "model",
+            "propertyDepth": 0
+          }
+        ],
+        "issues": []
+      },
+      {
+        "path": "/privacy",
+        "canonical": [
+          "",
+          "privacy"
+        ],
+        "nodes": [
+          {
+            "path": [
+              "t",
+              "t"
+            ],
+            "segment": "",
+            "fields": [
+              "s",
+              "h",
+              "d",
+              "c"
+            ],
+            "head": {
+              "kind": "number",
+              "value": 528
+            },
+            "data": {
+              "kind": "object",
+              "keys": [
+                "r",
+                "p",
+                "v"
+              ]
+            },
+            "children": {
+              "kind": "object",
+              "keys": [
+                "children"
+              ]
+            },
+            "childrenType": "map",
+            "strict": true
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children"
+            ],
+            "segment": "privacy",
+            "fields": [
+              "s",
+              "h",
+              "d",
+              "c"
+            ],
+            "head": {
+              "kind": "number",
+              "value": 512
+            },
+            "data": {
+              "kind": "object",
+              "keys": [
+                "r",
+                "p",
+                "v"
+              ]
+            },
+            "children": {
+              "kind": "object",
+              "keys": [
+                "children"
+              ]
+            },
+            "childrenType": "map",
+            "strict": true
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children",
+              "c",
+              "children"
+            ],
+            "segment": "__PAGE__",
+            "fields": [
+              "s",
+              "h",
+              "d"
+            ],
+            "head": {
+              "kind": "number",
+              "value": 512
+            },
+            "data": {
+              "kind": "object",
+              "keys": [
+                "r",
+                "p",
+                "v"
+              ]
+            },
+            "children": {
+              "kind": "undefined"
+            },
+            "childrenType": "direct",
+            "strict": false
+          }
+        ],
+        "leaves": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children",
+              "c",
+              "children"
+            ],
+            "type": "no-child-map",
+            "shape": {
+              "kind": "object",
+              "keys": [
+                "s",
+                "h",
+                "d"
+              ]
+            },
+            "fields": [
+              "s",
+              "h",
+              "d"
+            ]
+          }
+        ],
+        "refs": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c"
+            ],
+            "kind": "Q",
+            "row": "9",
+            "targetTag": "model",
+            "propertyDepth": 0
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children",
+              "c"
+            ],
+            "kind": "Q",
+            "row": "c",
+            "targetTag": "model",
+            "propertyDepth": 0
+          }
+        ],
+        "issues": []
+      }
+    ],
+    "packageCandidates": []
+  },
+  "oracle": {
+    "summary": {
+      "blocked": false,
+      "measured": 12,
+      "baselineMatches": 12,
+      "controlMean": 37.60541238168819,
+      "candidateMean": 37.60541238168819,
+      "localExact": 12,
+      "bottomLocalExact": 10,
+      "regional": 76,
+      "regionalExact": 74,
+      "regionalRegressions": 0,
+      "fullRegressions": 0,
+      "footerCases": 8,
+      "naturalFooterExact": 4,
+      "fixedFooterExact": 1,
+      "localFixedFooterExact": 8,
+      "errors": 0,
+      "layerParity": false
+    },
+    "rows": [
+      {
+        "path": "/",
+        "width": 1440,
+        "control": 34.48088477366255,
+        "candidate": 34.48088477366255,
+        "local": 0,
+        "bottomLocal": 0,
+        "regions": {
+          "header": {
+            "control": 17.975385802469138,
+            "candidate": 17.975385802469138,
+            "local": 0,
+            "pixels": 103680
+          },
+          "hero": {
+            "control": 19.459045364666515,
+            "candidate": 19.459045364666515,
+            "local": 0,
+            "pixels": 701280
+          },
+          "h1": {
+            "control": 24.545040072859745,
+            "candidate": 24.545040072859745,
+            "local": 0,
+            "pixels": 183000
+          },
+          "cta": {
+            "control": 48.431960227272725,
+            "candidate": 48.431960227272725,
+            "local": 0,
+            "pixels": 7040
+          },
+          "phone": {
+            "control": 96.14784661306042,
+            "candidate": 96.14784661306042,
+            "local": 0,
+            "pixels": 109440
+          },
+          "backgroundLeft": {
+            "control": 0.19160493827160494,
+            "candidate": 0.19160493827160494,
+            "local": 0,
+            "pixels": 16200
+          },
+          "backgroundRight": {
+            "control": 0.1962962962962963,
+            "candidate": 0.1962962962962963,
+            "local": 0,
+            "pixels": 16200
+          },
+          "footer": {
+            "control": 210.7511301440329,
+            "candidate": 210.7511301440329,
+            "local": 0,
+            "pixels": 1296000
+          }
+        },
+        "repeat": {
+          "footerVisible": true,
+          "natural": 0.024935185185185185,
+          "fixed": 0.08009310699588477,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/download",
+        "width": 1440,
+        "control": 16.33945601851852,
+        "candidate": 16.33945601851852,
+        "local": 0,
+        "bottomLocal": 0,
+        "regions": {
+          "hero": {
+            "control": 23.375331790123457,
+            "candidate": 23.375331790123457,
+            "local": 0,
+            "pixels": 777600
+          },
+          "h1": {
+            "control": 72.22661179698217,
+            "candidate": 72.22661179698217,
+            "local": 0,
+            "pixels": 9720
+          },
+          "backgroundLeft": {
+            "control": 2.3718518518518517,
+            "candidate": 2.3718518518518517,
+            "local": 0,
+            "pixels": 16200
+          },
+          "backgroundRight": {
+            "control": 2.3718518518518517,
+            "candidate": 2.3718518518518517,
+            "local": 0,
+            "pixels": 16200
+          }
+        },
+        "repeat": {
+          "footerVisible": false,
+          "natural": 0,
+          "fixed": 0,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 1440,
+        "control": 25.692099022633744,
+        "candidate": 25.692099022633744,
+        "local": 0,
+        "bottomLocal": 0,
+        "regions": {
+          "header": {
+            "control": 19.118772505144033,
+            "candidate": 19.118772505144033,
+            "local": 0,
+            "pixels": 103680
+          },
+          "hero": {
+            "control": 26.741120607787273,
+            "candidate": 26.741120607787273,
+            "local": 0,
+            "pixels": 673920
+          },
+          "h1": {
+            "control": 62.52418981481482,
+            "candidate": 62.52418981481482,
+            "local": 0,
+            "pixels": 40320
+          },
+          "cta": {
+            "control": 47.778929924242426,
+            "candidate": 47.778929924242426,
+            "local": 0,
+            "pixels": 7040
+          },
+          "backgroundLeft": {
+            "control": 12.04888888888889,
+            "candidate": 12.04888888888889,
+            "local": 0,
+            "pixels": 16200
+          },
+          "backgroundRight": {
+            "control": 12.04888888888889,
+            "candidate": 12.04888888888889,
+            "local": 0,
+            "pixels": 16200
+          },
+          "footer": {
+            "control": 212.36457381687242,
+            "candidate": 212.36457381687242,
+            "local": 0,
+            "pixels": 1296000
+          }
+        },
+        "repeat": {
+          "footerVisible": true,
+          "natural": 0,
+          "fixed": 0.08745498971193416,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/",
+        "width": 768,
+        "control": 40.423252529568146,
+        "candidate": 40.423252529568146,
+        "local": 0,
+        "bottomLocal": 0,
+        "regions": {
+          "header": {
+            "control": 29.187451774691358,
+            "candidate": 29.187451774691358,
+            "local": 0,
+            "pixels": 55296
+          },
+          "hero": {
+            "control": 28.933946843896,
+            "candidate": 28.933946843896,
+            "local": 0,
+            "pixels": 420096
+          },
+          "h1": {
+            "control": 28.161638463785703,
+            "candidate": 28.161638463785703,
+            "local": 0,
+            "pixels": 118664
+          },
+          "cta": {
+            "control": 47.37381628787879,
+            "candidate": 47.37381628787879,
+            "local": 0,
+            "pixels": 7040
+          },
+          "phone": {
+            "control": 89.41886365018549,
+            "candidate": 89.41886365018549,
+            "local": 0,
+            "pixels": 131544
+          },
+          "backgroundLeft": {
+            "control": 0.18643777412280702,
+            "candidate": 0.18643777412280702,
+            "local": 0,
+            "pixels": 9728
+          },
+          "backgroundRight": {
+            "control": 0.19315378289473684,
+            "candidate": 0.19315378289473684,
+            "local": 0,
+            "pixels": 9728
+          },
+          "footer": {
+            "control": 200.98651937265439,
+            "candidate": 200.98651937265439,
+            "local": 0,
+            "pixels": 750336
+          }
+        },
+        "repeat": {
+          "footerVisible": true,
+          "natural": 0.043060264557034,
+          "fixed": 0.1386214531445468,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/download",
+        "width": 768,
+        "control": 23.01641379462348,
+        "candidate": 23.01641379462348,
+        "local": 0,
+        "bottomLocal": 0,
+        "regions": {
+          "hero": {
+            "control": 34.29657294489611,
+            "candidate": 34.29657294489611,
+            "local": 0,
+            "pixels": 472320
+          },
+          "h1": {
+            "control": 72.22661179698217,
+            "candidate": 72.22661179698217,
+            "local": 0,
+            "pixels": 9720
+          },
+          "backgroundLeft": {
+            "control": 2.3671875,
+            "candidate": 2.3671875,
+            "local": 0,
+            "pixels": 9728
+          },
+          "backgroundRight": {
+            "control": 2.3671875,
+            "candidate": 2.3671875,
+            "local": 0,
+            "pixels": 9728
+          }
+        },
+        "repeat": {
+          "footerVisible": false,
+          "natural": 0,
+          "fixed": 0,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 768,
+        "control": 34.4031728108724,
+        "candidate": 34.4031728108724,
+        "local": 0,
+        "bottomLocal": 0,
+        "regions": {
+          "header": {
+            "control": 30.13715277777778,
+            "candidate": 30.13715277777778,
+            "local": 0,
+            "pixels": 55296
+          },
+          "hero": {
+            "control": 33.7585031077348,
+            "candidate": 33.7585031077348,
+            "local": 0,
+            "pixels": 417024
+          },
+          "h1": {
+            "control": 28.797558922558924,
+            "candidate": 28.797558922558924,
+            "local": 0,
+            "pixels": 31680
+          },
+          "cta": {
+            "control": 46.70890151515152,
+            "candidate": 46.70890151515152,
+            "local": 0,
+            "pixels": 7040
+          },
+          "backgroundLeft": {
+            "control": 12.04296875,
+            "candidate": 12.04296875,
+            "local": 0,
+            "pixels": 9728
+          },
+          "backgroundRight": {
+            "control": 12.04296875,
+            "candidate": 12.04296875,
+            "local": 0,
+            "pixels": 9728
+          },
+          "footer": {
+            "control": 210.8015525590775,
+            "candidate": 210.8015525590775,
+            "local": 0,
+            "pixels": 751104
+          }
+        },
+        "repeat": {
+          "footerVisible": true,
+          "natural": 0,
+          "fixed": 0.10648458801976823,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "control": 51.61564487382023,
+        "candidate": 51.61564487382023,
+        "local": 0,
+        "bottomLocal": 0.0021185239194717867,
+        "regions": {
+          "header": {
+            "control": 46.75072115384615,
+            "candidate": 46.75072115384615,
+            "local": 0,
+            "pixels": 24960
+          },
+          "hero": {
+            "control": 38.13047927308283,
+            "candidate": 38.13047927308283,
+            "local": 0,
+            "pixels": 197730
+          },
+          "h1": {
+            "control": 44.00573714285714,
+            "candidate": 44.00573714285714,
+            "local": 0,
+            "pixels": 43750
+          },
+          "cta": {
+            "control": 61.74295321637427,
+            "candidate": 61.74295321637427,
+            "local": 0,
+            "pixels": 11400
+          },
+          "phone": {
+            "control": 94.30302179572253,
+            "candidate": 94.30302179572253,
+            "local": 0,
+            "pixels": 78364
+          },
+          "backgroundLeft": {
+            "control": 0.1830963665086888,
+            "candidate": 0.1830963665086888,
+            "local": 0,
+            "pixels": 4220
+          },
+          "backgroundRight": {
+            "control": 0.18909952606635072,
+            "candidate": 0.18909952606635072,
+            "local": 0,
+            "pixels": 4220
+          },
+          "footer": {
+            "control": 190.70762040750193,
+            "candidate": 190.7066927937781,
+            "local": 0.0021185239194717867,
+            "pixels": 329160
+          }
+        },
+        "repeat": {
+          "footerVisible": true,
+          "natural": 0,
+          "fixed": 0.17712257463442296,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/download",
+        "width": 390,
+        "control": 36.1865313727873,
+        "candidate": 36.1865313727873,
+        "local": 0,
+        "bottomLocal": 0,
+        "regions": {
+          "hero": {
+            "control": 51.848940474384264,
+            "candidate": 51.848940474384264,
+            "local": 0,
+            "pixels": 197730
+          },
+          "h1": {
+            "control": 72.32976680384088,
+            "candidate": 72.32976680384088,
+            "local": 0,
+            "pixels": 9720
+          },
+          "backgroundLeft": {
+            "control": 2.459952606635071,
+            "candidate": 2.459952606635071,
+            "local": 0,
+            "pixels": 4220
+          },
+          "backgroundRight": {
+            "control": 2.459952606635071,
+            "candidate": 2.459952606635071,
+            "local": 0,
+            "pixels": 4220
+          }
+        },
+        "repeat": {
+          "footerVisible": false,
+          "natural": 0,
+          "fixed": 0,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 390,
+        "control": 38.29687284805768,
+        "candidate": 38.29687284805768,
+        "local": 0,
+        "bottomLocal": 0,
+        "regions": {
+          "header": {
+            "control": 47.695806623931624,
+            "candidate": 47.695806623931624,
+            "local": 0,
+            "pixels": 24960
+          },
+          "hero": {
+            "control": 36.594188805926954,
+            "candidate": 36.594188805926954,
+            "local": 0,
+            "pixels": 172770
+          },
+          "h1": {
+            "control": 40.59794486215539,
+            "candidate": 40.59794486215539,
+            "local": 0,
+            "pixels": 13300
+          },
+          "cta": {
+            "control": 34.68671023965142,
+            "candidate": 34.68671023965142,
+            "local": 0,
+            "pixels": 6885
+          },
+          "backgroundLeft": {
+            "control": 12.052132701421801,
+            "candidate": 12.052132701421801,
+            "local": 0,
+            "pixels": 4220
+          },
+          "backgroundRight": {
+            "control": 12.052132701421801,
+            "candidate": 12.052132701421801,
+            "local": 0,
+            "pixels": 4220
+          },
+          "footer": {
+            "control": 200.2681087211893,
+            "candidate": 200.2681087211893,
+            "local": 0,
+            "pixels": 329160
+          }
+        },
+        "repeat": {
+          "footerVisible": true,
+          "natural": 0,
+          "fixed": 0.07628205128205129,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/",
+        "width": 320,
+        "control": 58.068532738095236,
+        "candidate": 58.068532738095236,
+        "local": 0,
+        "bottomLocal": 0.002638392857142857,
+        "regions": {
+          "header": {
+            "control": 31.408268229166666,
+            "candidate": 31.408268229166666,
+            "local": 0,
+            "pixels": 20480
+          },
+          "hero": {
+            "control": 51.919514544025155,
+            "candidate": 51.919514544025155,
+            "local": 0,
+            "pixels": 169600
+          },
+          "h1": {
+            "control": 60.381790476190474,
+            "candidate": 60.381790476190474,
+            "local": 0,
+            "pixels": 35000
+          },
+          "cta": {
+            "control": 64.75400584795322,
+            "candidate": 64.75400584795322,
+            "local": 0,
+            "pixels": 11400
+          },
+          "phone": {
+            "control": 120.7109857168048,
+            "candidate": 120.7109857168048,
+            "local": 0,
+            "pixels": 22684
+          },
+          "backgroundLeft": {
+            "control": 0.3588095238095238,
+            "candidate": 0.3588095238095238,
+            "local": 0,
+            "pixels": 2800
+          },
+          "backgroundRight": {
+            "control": 0.34904761904761905,
+            "candidate": 0.34904761904761905,
+            "local": 0,
+            "pixels": 2800
+          },
+          "footer": {
+            "control": 186.7910625,
+            "candidate": 186.78988541666666,
+            "local": 0.002638392857142857,
+            "pixels": 224000
+          }
+        },
+        "repeat": {
+          "footerVisible": true,
+          "natural": 0.14391071428571428,
+          "fixed": 0.10763839285714286,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/download",
+        "width": 320,
+        "control": 49.65695089285714,
+        "candidate": 49.65695089285714,
+        "local": 0,
+        "bottomLocal": 0,
+        "regions": {
+          "hero": {
+            "control": 46.68773065476191,
+            "candidate": 46.68773065476191,
+            "local": 0,
+            "pixels": 134400
+          },
+          "h1": {
+            "control": 68.52964975845411,
+            "candidate": 68.52964975845411,
+            "local": 0,
+            "pixels": 16560
+          },
+          "backgroundLeft": {
+            "control": 2.3333333333333335,
+            "candidate": 2.3333333333333335,
+            "local": 0,
+            "pixels": 2800
+          },
+          "backgroundRight": {
+            "control": 2.3333333333333335,
+            "candidate": 2.3333333333333335,
+            "local": 0,
+            "pixels": 2800
+          }
+        },
+        "repeat": {
+          "footerVisible": false,
+          "natural": 0,
+          "fixed": 0,
+          "control": 0,
+          "candidate": 0
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 320,
+        "control": 43.0851369047619,
+        "candidate": 43.0851369047619,
+        "local": 0,
+        "bottomLocal": 0,
+        "regions": {
+          "header": {
+            "control": 32.07516276041667,
+            "candidate": 32.07516276041667,
+            "local": 0,
+            "pixels": 20480
+          },
+          "hero": {
+            "control": 48.36255852059925,
+            "candidate": 48.36255852059925,
+            "local": 0,
+            "pixels": 113920
+          },
+          "h1": {
+            "control": 47.74743107769424,
+            "candidate": 47.74743107769424,
+            "local": 0,
+            "pixels": 10640
+          },
+          "cta": {
+            "control": 77.90278382958121,
+            "candidate": 77.90278382958121,
+            "local": 0,
+            "pixels": 6885
+          },
+          "backgroundLeft": {
+            "control": 12,
+            "candidate": 12,
+            "local": 0,
+            "pixels": 2800
+          },
+          "backgroundRight": {
+            "control": 12,
+            "candidate": 12,
+            "local": 0,
+            "pixels": 2800
+          },
+          "footer": {
+            "control": 197.23569494047618,
+            "candidate": 197.23569494047618,
+            "local": 0,
+            "pixels": 224000
+          }
+        },
+        "repeat": {
+          "footerVisible": true,
+          "natural": 0.14673511904761904,
+          "fixed": 0,
+          "control": 0,
+          "candidate": 0
+        }
+      }
+    ]
+  },
+  "acceptance": {
+    "historicalFiles": "104/104 verified at initial V3.3 commit; final verification separate",
+    "unit": "37/37 cumulative distinct tests",
+    "browser": "16/16 layer preview",
+    "staticGeneration": "5/5 each preview",
+    "baseline": "12/12 exact; MAE 37.60541238168819",
+    "layer": "HOLD: zero measured production MAE regressions but local bottom exact 10/12 and regional exact 74/76",
+    "route": "PASS structural observed route branches, h/d semantics HOLD",
+    "footer": "HOLD: fixed Date insufficient",
+    "visual": "V3.1 remains accepted; no replacement",
+    "motion": "HOLD",
+    "assets": "HOLD",
+    "pixelPerfect": "HOLD"
+  },
+  "limitations": [
+    "Layer shadow logical parameter painted on original host, not separate active DOM shadow. Bezel/reflection transparent.",
+    "Production footer crop may cover entire viewport; matched bottom anchor is not document coordinate parity. Sequential natural/fixed sampling cannot establish causal effect.",
+    "No independent DPR2/3 or controlled subpixel-phase sweep; fractional geometry recorded only.",
+    "47 direct import-row bindings are not proof of actual UI correspondence. No original assets or source imported. No screenshots persisted or used for rendering."
+  ]
+}
