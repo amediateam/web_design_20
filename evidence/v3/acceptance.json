@@ -1,0 +1,302 @@
+{
+  "baseline": "e587b4b6cd37d6d7154b27137065da46a252c3c0",
+  "testedCommit": "8dfa11c81af148ebcff8e945082b99cfc2d4bd7f",
+  "runs": {
+    "v3": 50007834164,
+    "v2": 50007834217,
+    "v1": 50007834276
+  },
+  "artifact": 17092968997,
+  "summary": {
+    "requests": 34,
+    "http200": 34,
+    "blocked": false,
+    "errors": 0,
+    "historicalCompared": 30,
+    "historicalMatches": 30,
+    "jsParsed": 24,
+    "moduleIds": 572,
+    "physicalFactoryOccurrences": 418,
+    "aliasGroups": 49,
+    "registrations": 586,
+    "scopeRejectedCalls": 919,
+    "lexicalCandidateEdges": 6428,
+    "uniqueMethodEdges": 6371,
+    "resolvedTargets": 6428,
+    "flightImportOccurrences": 9,
+    "uniqueFlightIds": 3,
+    "matchedFlightIds": 3,
+    "routeTrees": 0,
+    "assetCandidates": 23,
+    "classification": {
+      "unclassified": 561,
+      "next-candidate": 3,
+      "react-candidate": 4,
+      "site-candidate": 18
+    },
+    "methods": {
+      "i": 1510,
+      "r": 506,
+      "l": 3,
+      "v": 28,
+      "f": 1,
+      "A": 6,
+      "L": 1,
+      "s": 376,
+      "n": 1
+    }
+  },
+  "routes": [
+    {
+      "url": "https://dawn.xyz/",
+      "dom": {
+        "header": 2,
+        "img": 3,
+        "button": 2,
+        "main": 1,
+        "h1": 1,
+        "h2": 1
+      },
+      "svg": {
+        "count": 0,
+        "paths": 0
+      },
+      "flight": {
+        "parts": 1,
+        "parsed": 7,
+        "unparsed": 1,
+        "tags": {
+          "model": 4,
+          "I": 3
+        },
+        "imports": [
+          {
+            "row": "5",
+            "moduleId": "48182",
+            "export": "default"
+          },
+          {
+            "row": "6",
+            "moduleId": "33918",
+            "export": "default"
+          },
+          {
+            "row": "d",
+            "moduleId": "63491",
+            "export": "default"
+          }
+        ],
+        "trees": [],
+        "references": [],
+        "sha256": "6df33b9bd27c5469986203e3a94b2c13ffc1bf3594308dee3443025f46f4d12f"
+      }
+    },
+    {
+      "url": "https://dawn.xyz/download",
+      "dom": {
+        "main": 1,
+        "img": 1,
+        "section": 1,
+        "h1": 1
+      },
+      "svg": {
+        "count": 2,
+        "paths": 1
+      },
+      "flight": {
+        "parts": 1,
+        "parsed": 7,
+        "unparsed": 1,
+        "tags": {
+          "model": 4,
+          "I": 3
+        },
+        "imports": [
+          {
+            "row": "5",
+            "moduleId": "48182",
+            "export": "default"
+          },
+          {
+            "row": "6",
+            "moduleId": "33918",
+            "export": "default"
+          },
+          {
+            "row": "10",
+            "moduleId": "63491",
+            "export": "default"
+          }
+        ],
+        "trees": [],
+        "references": [],
+        "sha256": "d745694d35eeecbbb044c6f7c4cf5b7abe7ad0f52a98356839ec083435537efa"
+      }
+    },
+    {
+      "url": "https://dawn.xyz/privacy",
+      "dom": {
+        "header": 2,
+        "img": 5,
+        "button": 3,
+        "main": 1,
+        "section": 3,
+        "h1": 1,
+        "footer": 1,
+        "h2": 1
+      },
+      "svg": {
+        "count": 2,
+        "paths": 4
+      },
+      "flight": {
+        "parts": 1,
+        "parsed": 7,
+        "unparsed": 1,
+        "tags": {
+          "model": 4,
+          "I": 3
+        },
+        "imports": [
+          {
+            "row": "5",
+            "moduleId": "48182",
+            "export": "default"
+          },
+          {
+            "row": "6",
+            "moduleId": "33918",
+            "export": "default"
+          },
+          {
+            "row": "10",
+            "moduleId": "63491",
+            "export": "default"
+          }
+        ],
+        "trees": [],
+        "references": [],
+        "sha256": "1b282fd6aa8fa28c95e08c0adf7412c3c5d9cd0b15d00875235e5b2f70c7d334"
+      }
+    }
+  ],
+  "visual": {
+    "planned": 12,
+    "attempted": 12,
+    "measured": 12,
+    "blocked": false,
+    "meanMAE": 38.33231998782278,
+    "errors": 0
+  },
+  "visualRows": [
+    {
+      "path": "/",
+      "width": 1440,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 36.46962602880659
+    },
+    {
+      "path": "/download",
+      "width": 1440,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 16.33945601851852
+    },
+    {
+      "path": "/privacy",
+      "width": 1440,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 25.692099022633744
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 42.113252851698135
+    },
+    {
+      "path": "/download",
+      "width": 768,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 23.01641379462348
+    },
+    {
+      "path": "/privacy",
+      "width": 768,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 34.4031728108724
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 54.17163385587556
+    },
+    {
+      "path": "/download",
+      "width": 390,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 36.1865313727873
+    },
+    {
+      "path": "/privacy",
+      "width": 390,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 38.29687284805768
+    },
+    {
+      "path": "/",
+      "width": 320,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 60.556693452380955
+    },
+    {
+      "path": "/download",
+      "width": 320,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 49.65695089285714
+    },
+    {
+      "path": "/privacy",
+      "width": 320,
+      "productionStatus": 200,
+      "labStatus": 200,
+      "mae": 43.0851369047619
+    }
+  ],
+  "lock": {
+    "entries": 81,
+    "lockfileVersion": 3,
+    "source": "V3 CI generated lock; npm ci verification pending"
+  },
+  "acceptance": {
+    "historicalFiles": "48/48",
+    "unit": "16/16",
+    "browser": "28/28",
+    "builds": "3/3",
+    "staticGenerationV3": "5/5",
+    "visualComparison": "12/12 measured",
+    "flightParity": "HOLD",
+    "runtimeSemantics": "HOLD",
+    "originalSource": "HOLD",
+    "pixelPerfect": "HOLD",
+    "motionParity": "HOLD"
+  },
+  "limitations": [
+    "V3 stricter Flight framing extracts 9 import occurrences, below historical V2 45; exact tree not extracted (0). V2 evidence remains intact; not accepted as replacement.",
+    "Classification counts are registration occurrences, not unique module IDs; markers do not prove ownership.",
+    "919 same-name calls excluded by lexical binding; candidate edge count unchanged, not runtime-verified.",
+    "Visual MAE is diagnostic first viewport baseline, no parity threshold accepted. Cross-origin blocked, reduced motion; no motion or visual fidelity claim.",
+    "No original code or asset bytes imported; V3 UI remains a decomposition of V2, not a production transcription."
+  ]
+}
