@@ -1,0 +1,58 @@
+name: DAWN V3.5 equivalent scroll and runtime evidence
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'next-v3/v35/**'
+      - '.github/workflows/recovery-v35.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+jobs:
+  v35:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: next-v3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: node --test v31/flight.test.mjs v32/v32.test.mjs v32/typed.test.mjs v33/v33.test.mjs v34/v34.test.mjs v35/v35.test.mjs
+      - run: node v33/leaf-audit.mjs && node v34/field-audit.mjs
+      - run: node v31/materialize-preview.mjs && node v33/materialize.mjs && node v34/materialize.mjs
+      - run: |
+          cp v33/layers.spec.mjs .audit-output/preview-v34/tests/browser/
+          for p in preview-v31 preview-v33 preview-v34; do
+            (cd .audit-output/$p && npm ci --no-audit --no-fund && npm run build) || exit 1
+          done
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          cd .audit-output/preview-v34
+          npm run test:browser
+      - run: |
+          (cd .audit-output/preview-v31 && npm run start -- --port 4175) >/tmp/v35-control.log 2>&1 &
+          (cd .audit-output/preview-v33 && npm run start -- --port 4176) >/tmp/v35-old.log 2>&1 &
+          (cd .audit-output/preview-v34 && npm run start -- --port 4177) >/tmp/v35-new.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4175/ >/dev/null && curl -fsS http://127.0.0.1:4176/ >/dev/null && curl -fsS http://127.0.0.1:4177/ >/dev/null && break; sleep 1; done
+          node v34/dpr.mjs
+          node v34/compare.mjs
+          node v35/components.mjs
+      - run: node v35/scroll.mjs
+      - run: node v35/runtime.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v35-equivalent-runtime
+          path: |
+            next-v3/.audit-output/v35-*.json
+            next-v3/.audit-output/v34-*.json
+            next-v3/.audit-output/v33-leaf.json
+            next-v3/.audit-output/preview-v34/test-results/
+          include-hidden-files: true
