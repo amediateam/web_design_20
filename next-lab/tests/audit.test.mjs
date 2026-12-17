@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {analyzeJS,analyzeCSS,analyzeHTML} from '../audit/analyze.mjs';
+import {routes,officialLinks} from '../lib/production.mjs';
+test('flat Turbopack registration and alias',()=>{const x=analyzeJS('(globalThis.TURBOPACK=globalThis.TURBOPACK||[]).push([document.currentScript,12,13,e=>{e.i(42);e.s(99)} ,42,e=>{}])');assert.deepEqual(x.factories.map(f=>f.id),['13','12','42']);assert.equal(x.edges.length,4)});
+test('object registry',()=>{const x=analyzeJS('globalThis.TURBOPACK.push(["x",{12:e=>e.r(34),34:function(e){}}])');assert.equal(x.factories.length,2);assert.equal(x.edges[0].to,'34')});
+test('non registry ignored',()=>assert.equal(analyzeJS('other.push(["x",123,e=>e.i(456)])').factories.length,0));
+test('css counts',()=>{const x=analyzeCSS(':root{--x:#fff;color:var(--x)} @keyframes fade{to{opacity:0}}');assert.equal(x.rules,2);assert.equal(x.declarations,3);assert.equal(x.customDeclarations,1);assert.equal(x.keyframes.length,1)});
+test('Flight static import',()=>{const payload='a:I[12,["static/chunks/foo.js"],"default"]\n';const x=analyzeHTML('<script>self.__next_f.push([1,'+JSON.stringify(payload)+'])</script>');assert.equal(x.flight.imports[0].moduleId,'12');assert.equal(x.flight.scriptParts,1)});
+test('route contract',()=>assert.deepEqual(routes,['/','/download','/privacy']));
+test('official outbound destinations',()=>{assert.equal(new URL(officialLinks.download).origin,'https://dawn.xyz');assert.equal(new URL(officialLinks.ios).hostname,'apps.apple.com');assert.equal(new URL(officialLinks.android).hostname,'play.google.com')});
