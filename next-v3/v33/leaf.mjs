@@ -17,7 +17,7 @@ export function inspectLeaves(decoded){
  if(r.terminal||!v||typeof v!=='object'||Array.isArray(v)||stack.has(v)||!Object.hasOwn(v,'s')){leaves.push({path,type:r.type,shape:shape(v),targetTag:r.row?rows.get(r.row):null});return}
  stack=new Set(stack).add(v);const fields=Object.keys(v).filter(key),s=resolve(v.s,[...path,'s']).value,c=resolve(v.c,[...path,'c']),d=resolve(v.d,[...path,'d']);
  const node={path,segment:seg(s)?s:null,fields,head:shape(v.h),data:shape(d.value),children:shape(c.value),childrenType:c.type,strict:['s','h','d','c'].every(k=>Object.hasOwn(v,k))};nodes.push(node);
- if(!Object.hasOwn(v,'c')||v.c===null||c.value===null){leaves.push({path,type:'no-child-map',shape:shape(v),fields});return}
+ if(!c.terminal&&(!Object.hasOwn(v,'c')||v.c===null||c.value===null)){leaves.push({path,type:'no-child-map',shape:shape(v),fields});return}
  if(c.terminal||!c.value||typeof c.value!=='object'||Array.isArray(c.value)){issues.push({path,kind:'child-shape',shape:shape(c.value)});return}
  for(const [k,x] of Object.entries(c.value))if(key(k))walk(x,[...path,'c',k],stack,depth+1)
  }
