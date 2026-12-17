@@ -2,18 +2,21 @@
   "baseline": "feb29ebe3600e1bdba383f026d0b896f7bd51f85",
   "testedCommits": [
     "f475e3c97005dc2b420b1d577dee8f4453fa068b",
-    "6ccc356cd56d573fe46bc39428354c33ba49c023"
+    "6ccc356cd56d573fe46bc39428354c33ba49c023",
+    "fbc1a93aaffe7b53dea3b6e9db5fe86c32deee91"
   ],
   "runs": {
     "initial": 50024760287,
     "oracle": 50025244210,
     "v1": 50024760566,
     "v2": 50024760316,
-    "v3": 50024760368
+    "v3": 50024760368,
+    "preview": 50025924749
   },
   "artifacts": [
     17102605952,
-    17102801030
+    17102801030,
+    17102188715
   ],
   "flight": {
     "summary": {
@@ -1491,10 +1494,346 @@
     "browserBaseline": "28/28",
     "v31Browser": "12/12",
     "framing": "PASS for observed 3 streams",
-    "routeTree": "HOLD",
-    "candidate": "canvas-serif; measured injection acceptance only; built preview pending",
+    "routeTree": "HOLD: root t.t object shape observed; semantics not established",
+    "candidate": "PASS: isolated built preview, 12/12 paired measurements, 4 improved, 8 equal, 0 regression",
     "pixelPerfect": "HOLD",
     "motion": "HOLD",
-    "assets": "HOLD"
+    "assets": "HOLD",
+    "previewBrowser": "12/12",
+    "previewStaticGeneration": "5/5"
+  },
+  "preview": {
+    "summary": {
+      "blocked": false,
+      "measured": 12,
+      "controlMean": 38.33231998782278,
+      "candidateMean": 37.60541238168819,
+      "improved": 4,
+      "regressed": 0,
+      "errors": 0,
+      "accepted": true
+    },
+    "rows": [
+      {
+        "path": "/",
+        "width": 1440,
+        "height": 900,
+        "control": 36.46962602880659,
+        "candidate": 34.48088477366255,
+        "delta": -1.9887412551440349
+      },
+      {
+        "path": "/download",
+        "width": 1440,
+        "height": 900,
+        "control": 16.33945601851852,
+        "candidate": 16.33945601851852,
+        "delta": 0
+      },
+      {
+        "path": "/privacy",
+        "width": 1440,
+        "height": 900,
+        "control": 25.692099022633744,
+        "candidate": 25.692099022633744,
+        "delta": 0
+      },
+      {
+        "path": "/",
+        "width": 768,
+        "height": 1024,
+        "control": 42.113252851698135,
+        "candidate": 40.423252529568146,
+        "delta": -1.6900003221299897
+      },
+      {
+        "path": "/download",
+        "width": 768,
+        "height": 1024,
+        "control": 23.01641379462348,
+        "candidate": 23.01641379462348,
+        "delta": 0
+      },
+      {
+        "path": "/privacy",
+        "width": 768,
+        "height": 1024,
+        "control": 34.4031728108724,
+        "candidate": 34.4031728108724,
+        "delta": 0
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "height": 844,
+        "control": 54.17163385587556,
+        "candidate": 51.61564487382023,
+        "delta": -2.5559889820553323
+      },
+      {
+        "path": "/download",
+        "width": 390,
+        "height": 844,
+        "control": 36.1865313727873,
+        "candidate": 36.1865313727873,
+        "delta": 0
+      },
+      {
+        "path": "/privacy",
+        "width": 390,
+        "height": 844,
+        "control": 38.29687284805768,
+        "candidate": 38.29687284805768,
+        "delta": 0
+      },
+      {
+        "path": "/",
+        "width": 320,
+        "height": 700,
+        "control": 60.556693452380955,
+        "candidate": 58.068532738095236,
+        "delta": -2.488160714285719
+      },
+      {
+        "path": "/download",
+        "width": 320,
+        "height": 700,
+        "control": 49.65695089285714,
+        "candidate": 49.65695089285714,
+        "delta": 0
+      },
+      {
+        "path": "/privacy",
+        "width": 320,
+        "height": 700,
+        "control": 43.0851369047619,
+        "candidate": 43.0851369047619,
+        "delta": 0
+      }
+    ]
+  },
+  "routeT": {
+    "blocked": false,
+    "rows": [
+      {
+        "path": "/",
+        "status": 200,
+        "rootShape": {
+          "keys": [
+            "P",
+            "c",
+            "q",
+            "i",
+            "t",
+            "m",
+            "G",
+            "S",
+            "r",
+            "s",
+            "a",
+            "l",
+            "p",
+            "d",
+            "b"
+          ],
+          "values": {
+            "c": {
+              "array": 2,
+              "first": [
+                "",
+                ""
+              ]
+            },
+            "t": {
+              "keys": [
+                "t",
+                "h"
+              ],
+              "values": {
+                "t": {
+                  "keys": [
+                    "s",
+                    "h",
+                    "d",
+                    "c"
+                  ],
+                  "values": {
+                    "c": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "resolvedTShape": {
+          "keys": [
+            "t",
+            "h"
+          ],
+          "values": {
+            "t": {
+              "keys": [
+                "s",
+                "h",
+                "d",
+                "c"
+              ],
+              "values": {
+                "c": "string"
+              }
+            }
+          }
+        },
+        "trees": [],
+        "modelCount": 25,
+        "framingError": null
+      },
+      {
+        "path": "/download",
+        "status": 200,
+        "rootShape": {
+          "keys": [
+            "P",
+            "c",
+            "q",
+            "i",
+            "t",
+            "m",
+            "G",
+            "S",
+            "r",
+            "s",
+            "a",
+            "l",
+            "p",
+            "d",
+            "b"
+          ],
+          "values": {
+            "c": {
+              "array": 2,
+              "first": [
+                "",
+                "download"
+              ]
+            },
+            "t": {
+              "keys": [
+                "t",
+                "h"
+              ],
+              "values": {
+                "t": {
+                  "keys": [
+                    "s",
+                    "h",
+                    "d",
+                    "c"
+                  ],
+                  "values": {
+                    "c": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "resolvedTShape": {
+          "keys": [
+            "t",
+            "h"
+          ],
+          "values": {
+            "t": {
+              "keys": [
+                "s",
+                "h",
+                "d",
+                "c"
+              ],
+              "values": {
+                "c": "string"
+              }
+            }
+          }
+        },
+        "trees": [],
+        "modelCount": 25,
+        "framingError": null
+      },
+      {
+        "path": "/privacy",
+        "status": 200,
+        "rootShape": {
+          "keys": [
+            "P",
+            "c",
+            "q",
+            "i",
+            "t",
+            "m",
+            "G",
+            "S",
+            "r",
+            "s",
+            "a",
+            "l",
+            "p",
+            "d",
+            "b"
+          ],
+          "values": {
+            "c": {
+              "array": 2,
+              "first": [
+                "",
+                "privacy"
+              ]
+            },
+            "t": {
+              "keys": [
+                "t",
+                "h"
+              ],
+              "values": {
+                "t": {
+                  "keys": [
+                    "s",
+                    "h",
+                    "d",
+                    "c"
+                  ],
+                  "values": {
+                    "c": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "resolvedTShape": {
+          "keys": [
+            "t",
+            "h"
+          ],
+          "values": {
+            "t": {
+              "keys": [
+                "s",
+                "h",
+                "d",
+                "c"
+              ],
+              "values": {
+                "c": "string"
+              }
+            }
+          }
+        },
+        "trees": [],
+        "modelCount": 27,
+        "framingError": null
+      }
+    ]
   }
 }
