@@ -1,0 +1,2 @@
+import {test,expect} from '@playwright/test';
+test('six layers, placeholder accessible, no overflow',async({page})=>{await page.goto('/');const phone=page.locator('.hero .phone-layered');await expect(phone).toHaveAttribute('aria-label','Abstract phone placeholder');for(const layer of ['frame','screen','bezel','shadow','reflection','content'])await expect(layer==='frame'?phone:phone.locator('[data-phone-layer="'+layer+'"]')).toHaveCount(1);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true)});

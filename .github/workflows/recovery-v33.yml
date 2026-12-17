@@ -1,0 +1,51 @@
+name: DAWN V3.3 deterministic and layered evidence
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'next-v3/v33/**'
+      - '.github/workflows/recovery-v33.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+jobs:
+  v33:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    defaults:
+      run:
+        working-directory: next-v3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: node --test v31/flight.test.mjs v32/v32.test.mjs v32/typed.test.mjs v33/v33.test.mjs
+      - run: node v33/leaf-audit.mjs
+      - run: node v31/materialize-preview.mjs && node v33/materialize.mjs
+      - run: |
+          cp v33/layers.spec.mjs .audit-output/preview-v33/tests/browser/
+          for p in preview-v31 preview-v33; do
+            (cd .audit-output/$p && npm ci --no-audit --no-fund && npm run build) || exit 1
+          done
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          cd .audit-output/preview-v33
+          npm run test:browser
+      - run: |
+          (cd .audit-output/preview-v31 && npm run start -- --port 4175) >/tmp/dawn-v33-control.log 2>&1 &
+          (cd .audit-output/preview-v33 && npm run start -- --port 4176) >/tmp/dawn-v33-layer.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4175/ >/dev/null && curl -fsS http://127.0.0.1:4176/ >/dev/null && break; sleep 1; done
+          node v33/oracle.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v33-leaf-deterministic
+          path: |
+            next-v3/.audit-output/v33-*.json
+            next-v3/.audit-output/preview-v33/test-results/
+          include-hidden-files: true
