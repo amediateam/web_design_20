@@ -1,0 +1,4 @@
+# DAWN V3 cumulative ledger
+Baseline e587b4b6cd37d6d7154b27137065da46a252c3c0: 48 historical files; V2 tested commit 9a7084685f346698bdc077544dc7978237dc5361; runs 50004838862, 50004838977; artifacts 17091514928, 17092487993. Retain V1/V2 evidence unchanged. V2: 30/30 SHA-256, 572 IDs, 586 registrations, 6428 candidate edges, 45 Flight import occurrences, 849 CSS rules, 3048 declarations, 279 custom declarations, 14 keyframes, 23 assets, 9/9 unit, 16/16 browser, 5/5 static generation.
+
+V3 introduces separate component laboratory and scope-aware static audit, typed route-tree candidate extraction, public geometry/visual comparison and CSS typography/motion/SVG inventory. No production code copied, no public deployment, no credentials. Runtime method semantics remain HOLD: lexical binding resolution is not proof of meaning. Marker-based module classification is not definitive. Visual comparison is diagnostic, not pixel acceptance. CI results pending.

@@ -1,0 +1,30 @@
+{
+  "name": "dawn-v3-recovery-lab",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "playwright test",
+    "audit": "node audit/run.mjs",
+    "visual": "node audit/visual.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19",
+    "react-dom": "19",
+    "qrcode.react": "4.2.0"
+  },
+  "devDependencies": {
+    "acorn": "8.15.0",
+    "acorn-walk": "8.3.4",
+    "eslint-scope": "8.4.0",
+    "postcss": "8.5.6",
+    "parse5": "7.3.0",
+    "pngjs": "7.0.0",
+    "@playwright/test": "1.56.1"
+  }
+}

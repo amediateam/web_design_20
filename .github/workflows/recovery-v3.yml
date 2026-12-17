@@ -1,0 +1,41 @@
+name: DAWN V3 semantic and visual evidence
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+jobs:
+  v3:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: next-v3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: if test -f package-lock.json; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+      - run: node -e 'console.log("V3_LOCK "+JSON.stringify(require("./package-lock.json")))'
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - run: npm run audit
+      - run: |
+          npm run start -- --port 4175 > /tmp/dawn-v3-local.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4175/ >/dev/null && break; sleep 1; done
+          npm run visual
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-metadata-and-tests
+          path: |
+            next-v3/.audit-output/*.json
+            next-v3/package-lock.json
+            next-v3/test-results/
+          include-hidden-files: true

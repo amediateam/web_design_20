@@ -1,0 +1,2 @@
+# V3 component and evidence laboratory
+Independent decomposition of V2: Header, Footer, AccountSection, existing Hero/PhonePreview/QR dialog. No original code imported or visual improvement asserted. Use npm ci after lock acceptance; npm run build, npm test, npm run test:browser. npm run audit collects metadata only. npm run visual requires local start on port 4175 and a successful audit; it records viewport metrics, never raw production screenshots. Production route trees, module classification and visual/motion parity remain evidence-gated.

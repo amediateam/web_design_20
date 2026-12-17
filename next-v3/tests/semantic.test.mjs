@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {semanticJS,flightHTML,cssEvidence} from '../audit/semantic.mjs';
+test('alias and lexical shadowing',()=>{const x=semanticJS('globalThis.TURBOPACK.push(["x",12,13,e=>{e.i(42);function f(e){e.i(43)};(()=>e.r(44))()},42,e=>{}])');assert.equal(x.regs.length,2);assert.deepEqual(x.regs[0].ids,['12','13']);assert.equal(x.regs[0].rejected,1);assert.deepEqual(x.edges.map(e=>e.to),['42','44','42','44'])});
+test('block shadow',()=>{const x=semanticJS('globalThis.TURBOPACK.push(["x",1,e=>{{let e={};e.i(2)} e.i(3)}])');assert.equal(x.regs[0].rejected,1);assert.equal(x.edges[0].to,'3')});
+test('unrelated push ignored',()=>assert.equal(semanticJS('x.push(["x",1,e=>e.i(2)])').regs.length,0));
+test('object registry',()=>assert.equal(semanticJS('globalThis.TURBOPACK.push(["x",{1:e=>e.i(2)}])').regs.length,1));
+test('flight tree and import',()=>{const p='0:'+JSON.stringify({f:[[['',{children:['download',{children:['__PAGE__',{}]}]}],null]]})+'\na:I[12,[],"default"]\n';const x=flightHTML('<script>self.__next_f.push([1,'+JSON.stringify(p)+'])</script>');assert.equal(x.flight.trees[0].slots.children.segment,'download');assert.equal(x.flight.imports[0].moduleId,'12')});
+test('flight length-prefixed text',()=>{const p='a:T3,abc0:'+JSON.stringify({f:[]})+'\n';const x=flightHTML('<script>self.__next_f.push([1,'+JSON.stringify(p)+'])</script>');assert.equal(x.flight.tags.T,1);assert.equal(x.flight.parsed,1)});
+test('css evidence',()=>{const x=cssEvidence(':root{--x:1;font-size:20px;animation:foo 1s; background:url(/assets/x.svg)}');assert.equal(x.svgURLs,1);assert.deepEqual(x.fonts['font-size'],['20px']);assert.equal(x.motion.animation,1)});
