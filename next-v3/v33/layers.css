@@ -1,6 +1,6 @@
 /* V3.3 geometry-preserving decomposition. Bezel and reflection inactive until evidence. */
-.phone-layered{position:relative;box-shadow:none;--layer-shadow:0 25px 45px #0002;--layer-bezel:transparent;--layer-reflection:transparent}
+.phone-layered{position:relative;box-shadow:var(--layer-shadow);--layer-shadow:0 25px 45px #0002;--layer-bezel:transparent;--layer-reflection:transparent}
 .phone-layered>.phone-shadow,.phone-layered>.phone-bezel,.phone-layered>.phone-reflection{position:absolute;inset:0;border-radius:inherit;pointer-events:none}
-.phone-layered>.phone-shadow{box-shadow:var(--layer-shadow)}
+.phone-layered>.phone-shadow{box-shadow:none} /* logical layer; host paints original shadow to preserve rasterization */
 .phone-layered>.phone-bezel{box-shadow:inset 0 0 0 1px var(--layer-bezel)}
 .phone-layered>.phone-reflection{background:var(--layer-reflection)}
