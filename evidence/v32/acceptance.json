@@ -1,0 +1,1203 @@
+{
+  "baseline": "25fdb92117bce8ce3ac89fc8ad711726232a3dac",
+  "testedCommits": [
+    "5f2ec4a8ccd1ee47b5b1e71a06b49229ca4968e6"
+  ],
+  "runs": {
+    "initial": 50027981629
+  },
+  "artifacts": [
+    17104085004
+  ],
+  "object": {
+    "summary": {
+      "blocked": false,
+      "requests": 34,
+      "historicalCompared": 30,
+      "historicalMatches": 30,
+      "streamMatches": 3,
+      "frames": 157,
+      "bytes": 78179,
+      "imports": 45,
+      "clientIds": 16,
+      "mappedIds": 16,
+      "objectNodes": 3,
+      "treeBindings": 15,
+      "modelReferences": 80,
+      "matchedModelReferences": 47,
+      "moduleIds": 572,
+      "errors": 0
+    },
+    "rows": [
+      {
+        "url": "https://dawn.xyz/",
+        "canonical": [
+          "",
+          ""
+        ],
+        "rootT": {
+          "kind": "object",
+          "keys": [
+            "t",
+            "h"
+          ]
+        },
+        "objectNodes": [
+          {
+            "path": [
+              "t",
+              "t"
+            ],
+            "chain": [],
+            "fields": {
+              "s": {
+                "raw": {
+                  "kind": "segment",
+                  "value": ""
+                },
+                "resolved": {
+                  "kind": "segment",
+                  "value": ""
+                },
+                "chain": []
+              },
+              "h": {
+                "raw": {
+                  "kind": "number"
+                },
+                "resolved": {
+                  "kind": "number"
+                },
+                "chain": []
+              },
+              "d": {
+                "raw": {
+                  "kind": "object",
+                  "keys": [
+                    "r",
+                    "p",
+                    "v"
+                  ]
+                },
+                "resolved": {
+                  "kind": "object",
+                  "keys": [
+                    "r",
+                    "p",
+                    "v"
+                  ]
+                },
+                "chain": []
+              },
+              "c": {
+                "raw": {
+                  "kind": "string",
+                  "length": 3
+                },
+                "resolved": {
+                  "kind": "string",
+                  "length": 3
+                },
+                "chain": []
+              }
+            }
+          }
+        ],
+        "treeBindings": [
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              1
+            ],
+            "row": "5",
+            "import": {
+              "moduleId": "48182",
+              "export": "default"
+            }
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1
+            ],
+            "row": "6",
+            "import": {
+              "moduleId": "33918",
+              "export": "default"
+            }
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              3,
+              "template"
+            ],
+            "row": "7",
+            "import": null
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              3,
+              "notFound"
+            ],
+            "row": "8",
+            "import": null
+          },
+          {
+            "path": [
+              "t",
+              "h",
+              "r"
+            ],
+            "row": "b",
+            "import": null
+          }
+        ],
+        "unresolved": [
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              0,
+              3,
+              "children",
+              0,
+              3,
+              "dangerouslySetInnerHTML",
+              "__html"
+            ],
+            "reference": "$2"
+          }
+        ]
+      },
+      {
+        "url": "https://dawn.xyz/download",
+        "canonical": [
+          "",
+          "download"
+        ],
+        "rootT": {
+          "kind": "object",
+          "keys": [
+            "t",
+            "h"
+          ]
+        },
+        "objectNodes": [
+          {
+            "path": [
+              "t",
+              "t"
+            ],
+            "chain": [],
+            "fields": {
+              "s": {
+                "raw": {
+                  "kind": "segment",
+                  "value": ""
+                },
+                "resolved": {
+                  "kind": "segment",
+                  "value": ""
+                },
+                "chain": []
+              },
+              "h": {
+                "raw": {
+                  "kind": "number"
+                },
+                "resolved": {
+                  "kind": "number"
+                },
+                "chain": []
+              },
+              "d": {
+                "raw": {
+                  "kind": "object",
+                  "keys": [
+                    "r",
+                    "p",
+                    "v"
+                  ]
+                },
+                "resolved": {
+                  "kind": "object",
+                  "keys": [
+                    "r",
+                    "p",
+                    "v"
+                  ]
+                },
+                "chain": []
+              },
+              "c": {
+                "raw": {
+                  "kind": "string",
+                  "length": 3
+                },
+                "resolved": {
+                  "kind": "string",
+                  "length": 3
+                },
+                "chain": []
+              }
+            }
+          }
+        ],
+        "treeBindings": [
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              1
+            ],
+            "row": "5",
+            "import": {
+              "moduleId": "48182",
+              "export": "default"
+            }
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1
+            ],
+            "row": "6",
+            "import": {
+              "moduleId": "33918",
+              "export": "default"
+            }
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              3,
+              "template"
+            ],
+            "row": "7",
+            "import": null
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              3,
+              "notFound"
+            ],
+            "row": "8",
+            "import": null
+          },
+          {
+            "path": [
+              "t",
+              "h",
+              "r"
+            ],
+            "row": "e",
+            "import": null
+          }
+        ],
+        "unresolved": [
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              0,
+              3,
+              "children",
+              0,
+              3,
+              "dangerouslySetInnerHTML",
+              "__html"
+            ],
+            "reference": "$2"
+          }
+        ]
+      },
+      {
+        "url": "https://dawn.xyz/privacy",
+        "canonical": [
+          "",
+          "privacy"
+        ],
+        "rootT": {
+          "kind": "object",
+          "keys": [
+            "t",
+            "h"
+          ]
+        },
+        "objectNodes": [
+          {
+            "path": [
+              "t",
+              "t"
+            ],
+            "chain": [],
+            "fields": {
+              "s": {
+                "raw": {
+                  "kind": "segment",
+                  "value": ""
+                },
+                "resolved": {
+                  "kind": "segment",
+                  "value": ""
+                },
+                "chain": []
+              },
+              "h": {
+                "raw": {
+                  "kind": "number"
+                },
+                "resolved": {
+                  "kind": "number"
+                },
+                "chain": []
+              },
+              "d": {
+                "raw": {
+                  "kind": "object",
+                  "keys": [
+                    "r",
+                    "p",
+                    "v"
+                  ]
+                },
+                "resolved": {
+                  "kind": "object",
+                  "keys": [
+                    "r",
+                    "p",
+                    "v"
+                  ]
+                },
+                "chain": []
+              },
+              "c": {
+                "raw": {
+                  "kind": "string",
+                  "length": 3
+                },
+                "resolved": {
+                  "kind": "string",
+                  "length": 3
+                },
+                "chain": []
+              }
+            }
+          }
+        ],
+        "treeBindings": [
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              1
+            ],
+            "row": "5",
+            "import": {
+              "moduleId": "48182",
+              "export": "default"
+            }
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1
+            ],
+            "row": "6",
+            "import": {
+              "moduleId": "33918",
+              "export": "default"
+            }
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              3,
+              "template"
+            ],
+            "row": "7",
+            "import": null
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              3,
+              "notFound"
+            ],
+            "row": "8",
+            "import": null
+          },
+          {
+            "path": [
+              "t",
+              "h",
+              "r"
+            ],
+            "row": "e",
+            "import": null
+          }
+        ],
+        "unresolved": [
+          {
+            "path": [
+              "t",
+              "t",
+              "d",
+              "r",
+              3,
+              "children",
+              1,
+              3,
+              "children",
+              0,
+              3,
+              "children",
+              0,
+              3,
+              "dangerouslySetInnerHTML",
+              "__html"
+            ],
+            "reference": "$2"
+          }
+        ]
+      }
+    ],
+    "mapping": [
+      {
+        "id": "48182",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/2h--6vezq-7wx.js",
+            "sha256": "9e5fd24630425cc72b116cdef28845123abf69ef9271c9f4819aecfaff3094d4",
+            "markers": [
+              "site"
+            ]
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "id": "33918",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/2h--6vezq-7wx.js",
+            "sha256": "d2f472ff9e821061c0fbe7443e7874ec17ef10c58c043a78eec0f6c1d4a88e9e",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "id": "63491",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/0duozn9eutzvz.js",
+            "sha256": "bb3cc49174c9690e28862cbab09695da87f0fd988f81c0eb2b3194917c232fc3",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "id": "36783",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/2h--6vezq-7wx.js",
+            "sha256": "739857c24cc63f4927cacce3418b2c3b498e75967fa283286b2017710eee2482",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "id": "36852",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/2h--6vezq-7wx.js",
+            "sha256": "f11f1a7655e0e3241c08d8b6ae03b36b5d045439ab6fb8c31e22099335f6fbca",
+            "markers": [
+              "site"
+            ]
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "id": "59313",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/0u3oaq-duvrr-.js",
+            "sha256": "ecd63fe9fa8a2fb402c85d5fb779d7faf78ad38efa5d402a94f802ef877f67f1",
+            "markers": []
+          },
+          {
+            "chunk": "/_next/static/chunks/0qu4_y43qb5tg.js",
+            "sha256": "7736e25423b1a77bc88b950732570ce668abebb7c4929ff805cffe417e64afd8",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "id": "7457",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/0u3oaq-duvrr-.js",
+            "sha256": "21f66db1a8409e71eaaaa3a6a02cb86708cde40a45c05d54bd1c808ff5742689",
+            "markers": []
+          },
+          {
+            "chunk": "/_next/static/chunks/1e-uf7qg66zdh.js",
+            "sha256": "fea55ee953f8b10bedabaa3f2eca0e61dbd7d58b54b7940682191da39836a034",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "RestingLogo"
+        ]
+      },
+      {
+        "id": "89507",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/1wkxhtcuz5izk.js",
+            "sha256": "8dbba1e29f35c8e43466f345c947f4b57ea3a19edc4efc6a548e3ee37d3614b8",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "id": "67913",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/1wkxhtcuz5izk.js",
+            "sha256": "9f084a35f287bcec9a7ee23247d31c604dd77e4b4bbb1fe8e351514929cc8cee",
+            "markers": []
+          }
+        ],
+        "exports": [
+          null
+        ]
+      },
+      {
+        "id": "25970",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/07fmcl16f7h6m.js",
+            "sha256": "98ca865d202d879568c2a03a26a5919d65d506718450953bdd75c7e781dcdcd2",
+            "markers": [
+              "site"
+            ]
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "id": "13642",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/0qu4_y43qb5tg.js",
+            "sha256": "d0891fe77932cedb23c2adc4ebe346ff04756800cddf8069fa83b394ac040bb4",
+            "markers": [
+              "site"
+            ]
+          },
+          {
+            "chunk": "/_next/static/chunks/2odt0iikgahfh.js",
+            "sha256": "8f92cee7d5581afa1caa32c2d10f54e9d37317d9f276c165991eef5de4c017c2",
+            "markers": [
+              "site"
+            ]
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "id": "47112",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/011sg-_6pc49t.js",
+            "sha256": "d4729ed9550d806bf88042588d5fe9a37ce27936a9935c7b42dbec3f279e0e3a",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "OutletBoundary",
+          "$22",
+          "$25",
+          "$21",
+          "$24"
+        ]
+      },
+      {
+        "id": "40884",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/2h--6vezq-7wx.js",
+            "sha256": "d1bf4fdf0a8d243d0d1b2d3c3dc095913750c91e977b256fc87c0a682b970755",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "IconMark"
+        ]
+      },
+      {
+        "id": "54740",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/21pq72njf3smn.js",
+            "sha256": "1c6b4da72c97bbe51bace6c6f088453a27585f0cd4c1925acf83ee3279a54b9d",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "id": "26170",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/1wkxhtcuz5izk.js",
+            "sha256": "f4692a5f4fa26756fc72ca8ad1987a8b996bcf65582e0da090f0bd40599b9f05",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "QrCode"
+        ]
+      },
+      {
+        "id": "6465",
+        "factories": [
+          {
+            "chunk": "/_next/static/chunks/1wkxhtcuz5izk.js",
+            "sha256": "3fa58b4ed0ecbd78fb0de79fcfe98a5cfc0f3afc682cccd411959d52be538d6f",
+            "markers": []
+          }
+        ],
+        "exports": [
+          "default"
+        ]
+      }
+    ]
+  },
+  "regional": {
+    "summary": {
+      "blocked": false,
+      "measured": 12,
+      "baselineMatches": 12,
+      "controlMean": 37.60541238168819,
+      "regionalMeasurements": 76,
+      "results": [
+        {
+          "name": "titanium",
+          "mean": 36.753079905567354,
+          "complete": 12,
+          "improved": 4,
+          "regressions": 0,
+          "regional": 76,
+          "regionRegressions": 5,
+          "accepted": false,
+          "missing": 0,
+          "overflows": 0
+        },
+        {
+          "name": "screen",
+          "mean": 37.592968143304574,
+          "complete": 12,
+          "improved": 2,
+          "regressions": 2,
+          "regional": 76,
+          "regionRegressions": 9,
+          "accepted": false,
+          "missing": 0,
+          "overflows": 0
+        },
+        {
+          "name": "shadow",
+          "mean": 37.592327976013806,
+          "complete": 12,
+          "improved": 3,
+          "regressions": 1,
+          "regional": 76,
+          "regionRegressions": 8,
+          "accepted": false,
+          "missing": 0,
+          "overflows": 0
+        },
+        {
+          "name": "composition",
+          "mean": 36.74065561299294,
+          "complete": 12,
+          "improved": 4,
+          "regressions": 0,
+          "regional": 76,
+          "regionRegressions": 6,
+          "accepted": false,
+          "missing": 0,
+          "overflows": 0
+        }
+      ],
+      "selected": null,
+      "errors": 0
+    },
+    "rows": [
+      {
+        "path": "/",
+        "width": 1440,
+        "control": 34.48088477366255,
+        "historical": 34.48088477366255,
+        "regions": {
+          "header": 17.975385802469138,
+          "hero": 19.459045364666515,
+          "h1": 24.545040072859745,
+          "cta": 48.431960227272725,
+          "phone": 96.14784661306042,
+          "backgroundLeft": 0.19160493827160494,
+          "backgroundRight": 0.1962962962962963,
+          "footer": 210.74862319958848
+        },
+        "offscreen": [],
+        "candidates": {
+          "titanium": 33.07711471193416,
+          "screen": 34.30982767489712,
+          "shadow": 34.436203703703704,
+          "composition": 32.90608899176955
+        }
+      },
+      {
+        "path": "/download",
+        "width": 1440,
+        "control": 16.33945601851852,
+        "historical": 16.33945601851852,
+        "regions": {
+          "hero": 23.375331790123457,
+          "h1": 72.22661179698217,
+          "backgroundLeft": 2.3718518518518517,
+          "backgroundRight": 2.3718518518518517
+        },
+        "offscreen": [
+          "header",
+          "cta",
+          "phone",
+          "footer"
+        ],
+        "candidates": {
+          "titanium": 16.33945601851852,
+          "screen": 16.33945601851852,
+          "shadow": 16.33945601851852,
+          "composition": 16.33945601851852
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 1440,
+        "control": 25.692099022633744,
+        "historical": 25.692099022633744,
+        "regions": {
+          "header": 19.118772505144033,
+          "hero": 26.741120607787273,
+          "h1": 62.52418981481482,
+          "cta": 47.778929924242426,
+          "backgroundLeft": 12.04888888888889,
+          "backgroundRight": 12.04888888888889,
+          "footer": 212.38078549382715
+        },
+        "offscreen": [
+          "phone"
+        ],
+        "candidates": {
+          "titanium": 25.692099022633744,
+          "screen": 25.692099022633744,
+          "shadow": 25.692099022633744,
+          "composition": 25.692099022633744
+        }
+      },
+      {
+        "path": "/",
+        "width": 768,
+        "control": 40.423252529568146,
+        "historical": 40.423252529568146,
+        "regions": {
+          "header": 29.187451774691358,
+          "hero": 28.933946843896,
+          "h1": 28.161638463785703,
+          "cta": 47.37381628787879,
+          "phone": 89.41886365018549,
+          "backgroundLeft": 0.18643777412280702,
+          "backgroundRight": 0.19315378289473684,
+          "footer": 200.98218753553962
+        },
+        "offscreen": [],
+        "candidates": {
+          "titanium": 37.59167989095052,
+          "screen": 39.9150136311849,
+          "shadow": 40.29729673597548,
+          "composition": 37.08363003200955
+        }
+      },
+      {
+        "path": "/download",
+        "width": 768,
+        "control": 23.01641379462348,
+        "historical": 23.01641379462348,
+        "regions": {
+          "hero": 34.29657294489611,
+          "h1": 72.22661179698217,
+          "backgroundLeft": 2.3671875,
+          "backgroundRight": 2.3671875
+        },
+        "offscreen": [
+          "header",
+          "cta",
+          "phone",
+          "footer"
+        ],
+        "candidates": {
+          "titanium": 23.01641379462348,
+          "screen": 23.01641379462348,
+          "shadow": 23.01641379462348,
+          "composition": 23.01641379462348
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 768,
+        "control": 34.4031728108724,
+        "historical": 34.4031728108724,
+        "regions": {
+          "header": 30.13715277777778,
+          "hero": 33.7585031077348,
+          "h1": 28.797558922558924,
+          "cta": 46.70890151515152,
+          "backgroundLeft": 12.04296875,
+          "backgroundRight": 12.04296875,
+          "footer": 210.79959188962735
+        },
+        "offscreen": [
+          "phone"
+        ],
+        "candidates": {
+          "titanium": 34.4031728108724,
+          "screen": 34.4031728108724,
+          "shadow": 34.4031728108724,
+          "composition": 34.4031728108724
+        }
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "control": 51.61564487382023,
+        "historical": 51.61564487382023,
+        "regions": {
+          "header": 46.75072115384615,
+          "hero": 38.13047927308283,
+          "h1": 44.00573714285714,
+          "cta": 61.74295321637427,
+          "phone": 94.30302179572253,
+          "backgroundLeft": 0.1830963665086888,
+          "backgroundRight": 0.18909952606635072,
+          "footer": 190.6068102645117
+        },
+        "offscreen": [],
+        "candidates": {
+          "titanium": 49.87718536071617,
+          "screen": 51.778673998460725,
+          "shadow": 51.57858285737433,
+          "composition": 50.04021853607161
+        }
+      },
+      {
+        "path": "/download",
+        "width": 390,
+        "control": 36.1865313727873,
+        "historical": 36.1865313727873,
+        "regions": {
+          "hero": 51.848940474384264,
+          "h1": 72.32976680384088,
+          "backgroundLeft": 2.459952606635071,
+          "backgroundRight": 2.459952606635071
+        },
+        "offscreen": [
+          "header",
+          "cta",
+          "phone",
+          "footer"
+        ],
+        "candidates": {
+          "titanium": 36.1865313727873,
+          "screen": 36.1865313727873,
+          "shadow": 36.1865313727873,
+          "composition": 36.1865313727873
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 390,
+        "control": 38.29687284805768,
+        "historical": 38.29687284805768,
+        "regions": {
+          "header": 47.695806623931624,
+          "hero": 36.594188805926954,
+          "h1": 40.59794486215539,
+          "cta": 34.68671023965142,
+          "backgroundLeft": 12.052132701421801,
+          "backgroundRight": 12.052132701421801,
+          "footer": 200.26106756592537
+        },
+        "offscreen": [
+          "phone"
+        ],
+        "candidates": {
+          "titanium": 38.29687284805768,
+          "screen": 38.29687284805768,
+          "shadow": 38.29687284805768,
+          "composition": 38.29687284805768
+        }
+      },
+      {
+        "path": "/",
+        "width": 320,
+        "control": 58.068532738095236,
+        "historical": 58.068532738095236,
+        "regions": {
+          "header": 31.408268229166666,
+          "hero": 51.919514544025155,
+          "h1": 60.381790476190474,
+          "cta": 64.75400584795322,
+          "phone": 120.7109857168048,
+          "backgroundLeft": 0.3588095238095238,
+          "backgroundRight": 0.34904761904761905,
+          "footer": 186.76896279761905
+        },
+        "offscreen": [],
+        "candidates": {
+          "titanium": 53.814345238095235,
+          "screen": 58.43546875,
+          "shadow": 58.11921875,
+          "composition": 54.18129613095238
+        }
+      },
+      {
+        "path": "/download",
+        "width": 320,
+        "control": 49.65695089285714,
+        "historical": 49.65695089285714,
+        "regions": {
+          "hero": 46.68773065476191,
+          "h1": 68.52964975845411,
+          "backgroundLeft": 2.3333333333333335,
+          "backgroundRight": 2.3333333333333335
+        },
+        "offscreen": [
+          "header",
+          "cta",
+          "phone",
+          "footer"
+        ],
+        "candidates": {
+          "titanium": 49.65695089285714,
+          "screen": 49.65695089285714,
+          "shadow": 49.65695089285714,
+          "composition": 49.65695089285714
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 320,
+        "control": 43.0851369047619,
+        "historical": 43.0851369047619,
+        "regions": {
+          "header": 32.07516276041667,
+          "hero": 48.36255852059925,
+          "h1": 47.74743107769424,
+          "cta": 77.90278382958121,
+          "backgroundLeft": 12,
+          "backgroundRight": 12,
+          "footer": 197.21724404761906
+        },
+        "offscreen": [
+          "phone"
+        ],
+        "candidates": {
+          "titanium": 43.0851369047619,
+          "screen": 43.0851369047619,
+          "shadow": 43.0851369047619,
+          "composition": 43.0851369047619
+        }
+      }
+    ]
+  },
+  "acceptance": {
+    "historicalFiles": "91/91",
+    "unit": "29/29",
+    "browser": "12/12 V3.1 preview regression",
+    "staticGeneration": "5/5",
+    "regional": "76 measured",
+    "baseline": "12/12 exact",
+    "candidate": "none accepted",
+    "routeTree": "HOLD: typed child reference investigation pending"
+  }
+}

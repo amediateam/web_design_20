@@ -1,0 +1,45 @@
+name: DAWN V3.2 typed route and scoped phone
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'next-v3/v32/typed-*'
+      - 'next-v3/v32/scoped.mjs'
+      - '.github/workflows/recovery-v32-scoped.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+jobs:
+  scoped:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: next-v3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: node --test v31/flight.test.mjs v32/v32.test.mjs v32/typed.test.mjs
+      - run: node v32/object-audit.mjs
+      - run: node v32/typed-audit.mjs
+      - run: node v31/materialize-preview.mjs
+      - run: |
+          cd .audit-output/preview-v31
+          npm ci --no-audit --no-fund
+          npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          (cd .audit-output/preview-v31 && npm run start -- --port 4175) >/tmp/dawn-v32-scoped.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4175/ >/dev/null && break; sleep 1; done
+          node v32/scoped.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v32-typed-scoped
+          path: next-v3/.audit-output/v32-*.json
+          include-hidden-files: true
