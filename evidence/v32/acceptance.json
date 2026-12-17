@@ -1,13 +1,24 @@
 {
   "baseline": "25fdb92117bce8ce3ac89fc8ad711726232a3dac",
   "testedCommits": [
-    "5f2ec4a8ccd1ee47b5b1e71a06b49229ca4968e6"
+    "5f2ec4a8ccd1ee47b5b1e71a06b49229ca4968e6",
+    "629ef02e9e3f336e83c35c2a6a79a1bbd52370a5"
   ],
   "runs": {
-    "initial": 50027981629
+    "initial": 50027981629,
+    "scoped": 50028593289,
+    "regressions": [
+      50027981371,
+      50027981396,
+      50027981397,
+      50027981529,
+      50027981478,
+      50027981350
+    ]
   },
   "artifacts": [
-    17104085004
+    17104085004,
+    17101839505
   ],
   "object": {
     "summary": {
@@ -1192,12 +1203,737 @@
   },
   "acceptance": {
     "historicalFiles": "91/91",
-    "unit": "29/29",
+    "unit": "32/32 cumulative (23 historical + 9 new); scoped CI 16/16",
     "browser": "12/12 V3.1 preview regression",
     "staticGeneration": "5/5",
-    "regional": "76 measured",
+    "regional": "76 control ROI each of two passes; 532 candidate ROI comparisons across seven variants",
     "baseline": "12/12 exact",
-    "candidate": "none accepted",
-    "routeTree": "HOLD: typed child reference investigation pending"
-  }
+    "candidate": "none accepted; V3.1 remains unchanged, Mean MAE 37.60541238168819, 12/12 baseline matches both passes",
+    "routeTree": "HOLD: four structural nodes with four resolved Map references, three unvalidated children; field meanings h/d not established; installed declaration matches 0",
+    "motion": "HOLD: reduced-motion scroll geometry only",
+    "assets": "HOLD: no original assets/font files imported",
+    "pixelPerfect": "HOLD"
+  },
+  "typed": {
+    "summary": {
+      "blocked": false,
+      "matchedHTML": 3,
+      "nodes": 4,
+      "mapNodes": 4,
+      "issues": 3,
+      "typedRefs": 4,
+      "declarationMatches": 0
+    },
+    "rows": [
+      {
+        "path": "/",
+        "status": 200,
+        "sha256Match": true,
+        "canonical": [
+          "",
+          ""
+        ],
+        "nodes": [
+          {
+            "path": [
+              "t",
+              "t"
+            ],
+            "segment": "",
+            "segmentType": "string",
+            "headType": "number",
+            "headValue": null,
+            "dataKind": "object",
+            "dataKeys": [
+              "r",
+              "p",
+              "v"
+            ],
+            "childrenKind": "map",
+            "slots": {
+              "children": null
+            }
+          }
+        ],
+        "refs": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c"
+            ],
+            "kind": "Q",
+            "row": "9",
+            "targetTag": "model"
+          }
+        ],
+        "issues": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children"
+            ],
+            "kind": "unvalidated-child"
+          }
+        ],
+        "framingError": null
+      },
+      {
+        "path": "/download",
+        "status": 200,
+        "sha256Match": true,
+        "canonical": [
+          "",
+          "download"
+        ],
+        "nodes": [
+          {
+            "path": [
+              "t",
+              "t"
+            ],
+            "segment": "",
+            "segmentType": "string",
+            "headType": "number",
+            "headValue": 16,
+            "dataKind": "object",
+            "dataKeys": [
+              "r",
+              "p",
+              "v"
+            ],
+            "childrenKind": "map",
+            "slots": {
+              "children": null
+            }
+          }
+        ],
+        "refs": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c"
+            ],
+            "kind": "Q",
+            "row": "9",
+            "targetTag": "model"
+          }
+        ],
+        "issues": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children"
+            ],
+            "kind": "unvalidated-child"
+          }
+        ],
+        "framingError": null
+      },
+      {
+        "path": "/privacy",
+        "status": 200,
+        "sha256Match": true,
+        "canonical": [
+          "",
+          "privacy"
+        ],
+        "nodes": [
+          {
+            "path": [
+              "t",
+              "t"
+            ],
+            "segment": "",
+            "segmentType": "string",
+            "headType": "number",
+            "headValue": null,
+            "dataKind": "object",
+            "dataKeys": [
+              "r",
+              "p",
+              "v"
+            ],
+            "childrenKind": "map",
+            "slots": {
+              "children": [
+                "t",
+                "t",
+                "c",
+                "children"
+              ]
+            }
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children"
+            ],
+            "segment": "privacy",
+            "segmentType": "string",
+            "headType": "number",
+            "headValue": null,
+            "dataKind": "object",
+            "dataKeys": [
+              "r",
+              "p",
+              "v"
+            ],
+            "childrenKind": "map",
+            "slots": {
+              "children": null
+            }
+          }
+        ],
+        "refs": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c"
+            ],
+            "kind": "Q",
+            "row": "9",
+            "targetTag": "model"
+          },
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children",
+              "c"
+            ],
+            "kind": "Q",
+            "row": "c",
+            "targetTag": "model"
+          }
+        ],
+        "issues": [
+          {
+            "path": [
+              "t",
+              "t",
+              "c",
+              "children",
+              "c",
+              "children"
+            ],
+            "kind": "unvalidated-child"
+          }
+        ],
+        "framingError": null
+      }
+    ],
+    "types": []
+  },
+  "scoped": {
+    "summary": {
+      "blocked": false,
+      "measured": 12,
+      "baselineMatches": 12,
+      "controlMean": 37.60541238168819,
+      "regionalMeasurements": 76,
+      "results": [
+        {
+          "name": "hero-titanium",
+          "mean": 36.82190110618539,
+          "complete": 12,
+          "improved": 4,
+          "regressions": 0,
+          "regional": 76,
+          "regionRegressions": 4,
+          "accepted": false,
+          "missing": 0,
+          "overflows": 0
+        },
+        {
+          "name": "hero-shell",
+          "mean": 36.825952550825484,
+          "complete": 12,
+          "improved": 4,
+          "regressions": 0,
+          "regional": 76,
+          "regionRegressions": 4,
+          "accepted": false,
+          "missing": 0,
+          "overflows": 0
+        },
+        {
+          "name": "hero-composition",
+          "mean": 36.80466128813219,
+          "complete": 12,
+          "improved": 4,
+          "regressions": 0,
+          "regional": 76,
+          "regionRegressions": 6,
+          "accepted": false,
+          "missing": 0,
+          "overflows": 0
+        }
+      ],
+      "selected": null,
+      "errors": 0
+    },
+    "rows": [
+      {
+        "path": "/",
+        "width": 1440,
+        "control": 34.48088477366255,
+        "historical": 34.48088477366255,
+        "regions": {
+          "header": 17.975385802469138,
+          "hero": 19.459045364666515,
+          "h1": 24.545040072859745,
+          "cta": 48.431960227272725,
+          "phone": 96.14784661306042,
+          "backgroundLeft": 0.19160493827160494,
+          "backgroundRight": 0.1962962962962963,
+          "footer": 210.75133333333332
+        },
+        "offscreen": [],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 33.07711471193416,
+            "regressions": [
+              {
+                "region": "footer",
+                "delta": 0.03905375514403886
+              }
+            ]
+          },
+          "hero-shell": {
+            "mae": 33.09218569958848,
+            "regressions": []
+          },
+          "hero-composition": {
+            "mae": 32.90608899176955,
+            "regressions": [
+              {
+                "region": "footer",
+                "delta": 0.03905375514403886
+              }
+            ]
+          }
+        }
+      },
+      {
+        "path": "/download",
+        "width": 1440,
+        "control": 16.33945601851852,
+        "historical": 16.33945601851852,
+        "regions": {
+          "hero": 23.375331790123457,
+          "h1": 72.22661179698217,
+          "backgroundLeft": 2.3718518518518517,
+          "backgroundRight": 2.3718518518518517
+        },
+        "offscreen": [
+          "header",
+          "cta",
+          "phone",
+          "footer"
+        ],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 16.33945601851852,
+            "regressions": []
+          },
+          "hero-shell": {
+            "mae": 16.33945601851852,
+            "regressions": []
+          },
+          "hero-composition": {
+            "mae": 16.33945601851852,
+            "regressions": []
+          }
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 1440,
+        "control": 25.692099022633744,
+        "historical": 25.692099022633744,
+        "regions": {
+          "header": 19.118772505144033,
+          "hero": 26.741120607787273,
+          "h1": 62.52418981481482,
+          "cta": 47.778929924242426,
+          "backgroundLeft": 12.04888888888889,
+          "backgroundRight": 12.04888888888889,
+          "footer": 212.38285313786008
+        },
+        "offscreen": [
+          "phone"
+        ],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 25.692099022633744,
+            "regressions": []
+          },
+          "hero-shell": {
+            "mae": 25.692099022633744,
+            "regressions": []
+          },
+          "hero-composition": {
+            "mae": 25.692099022633744,
+            "regressions": []
+          }
+        }
+      },
+      {
+        "path": "/",
+        "width": 768,
+        "control": 40.423252529568146,
+        "historical": 40.423252529568146,
+        "regions": {
+          "header": 29.187451774691358,
+          "hero": 28.933946843896,
+          "h1": 28.161638463785703,
+          "cta": 47.37381628787879,
+          "phone": 89.41886365018549,
+          "backgroundLeft": 0.18643777412280702,
+          "backgroundRight": 0.19315378289473684,
+          "footer": 200.98641453073466
+        },
+        "offscreen": [],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 38.417534298366974,
+            "regressions": [
+              {
+                "region": "phone",
+                "delta": 0.5669129720853903
+              },
+              {
+                "region": "footer",
+                "delta": 1.1380039520072955
+              }
+            ]
+          },
+          "hero-shell": {
+            "mae": 38.471531338161896,
+            "regressions": [
+              {
+                "region": "phone",
+                "delta": 0.4109094042044319
+              },
+              {
+                "region": "footer",
+                "delta": 1.0275787558285003
+              }
+            ]
+          },
+          "hero-composition": {
+            "mae": 37.85169813368056,
+            "regressions": [
+              {
+                "region": "phone",
+                "delta": 0.8054389912627471
+              },
+              {
+                "region": "footer",
+                "delta": 1.3831465725577345
+              }
+            ]
+          }
+        }
+      },
+      {
+        "path": "/download",
+        "width": 768,
+        "control": 23.01641379462348,
+        "historical": 23.01641379462348,
+        "regions": {
+          "hero": 34.29657294489611,
+          "h1": 72.22661179698217,
+          "backgroundLeft": 2.3671875,
+          "backgroundRight": 2.3671875
+        },
+        "offscreen": [
+          "header",
+          "cta",
+          "phone",
+          "footer"
+        ],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 23.01641379462348,
+            "regressions": []
+          },
+          "hero-shell": {
+            "mae": 23.01641379462348,
+            "regressions": []
+          },
+          "hero-composition": {
+            "mae": 23.01641379462348,
+            "regressions": []
+          }
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 768,
+        "control": 34.4031728108724,
+        "historical": 34.4031728108724,
+        "regions": {
+          "header": 30.13715277777778,
+          "hero": 33.7585031077348,
+          "h1": 28.797558922558924,
+          "cta": 46.70890151515152,
+          "backgroundLeft": 12.04296875,
+          "backgroundRight": 12.04296875,
+          "footer": 210.80192933779256
+        },
+        "offscreen": [
+          "phone"
+        ],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 34.4031728108724,
+            "regressions": []
+          },
+          "hero-shell": {
+            "mae": 34.4031728108724,
+            "regressions": []
+          },
+          "hero-composition": {
+            "mae": 34.4031728108724,
+            "regressions": []
+          }
+        }
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "control": 51.61564487382023,
+        "historical": 51.61564487382023,
+        "regions": {
+          "header": 46.75072115384615,
+          "hero": 38.13047927308283,
+          "h1": 44.00573714285714,
+          "cta": 61.74295321637427,
+          "phone": 94.30302179572253,
+          "backgroundLeft": 0.1830963665086888,
+          "backgroundRight": 0.18909952606635072,
+          "footer": 190.60990804877062
+        },
+        "offscreen": [],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 49.87718536071617,
+            "regressions": [
+              {
+                "region": "phone",
+                "delta": 1.9790720228676406
+              }
+            ]
+          },
+          "hero-shell": {
+            "mae": 49.885626037995706,
+            "regressions": [
+              {
+                "region": "phone",
+                "delta": 1.977676824392148
+              },
+              {
+                "region": "footer",
+                "delta": 0.00025114432696682343
+              }
+            ]
+          },
+          "hero-composition": {
+            "mae": 50.04021853607161,
+            "regressions": [
+              {
+                "region": "phone",
+                "delta": 3.578029026934132
+              },
+              {
+                "region": "footer",
+                "delta": 0.00025114432696682343
+              }
+            ]
+          }
+        }
+      },
+      {
+        "path": "/download",
+        "width": 390,
+        "control": 36.1865313727873,
+        "historical": 36.1865313727873,
+        "regions": {
+          "hero": 51.848940474384264,
+          "h1": 72.32976680384088,
+          "backgroundLeft": 2.459952606635071,
+          "backgroundRight": 2.459952606635071
+        },
+        "offscreen": [
+          "header",
+          "cta",
+          "phone",
+          "footer"
+        ],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 36.1865313727873,
+            "regressions": []
+          },
+          "hero-shell": {
+            "mae": 36.1865313727873,
+            "regressions": []
+          },
+          "hero-composition": {
+            "mae": 36.1865313727873,
+            "regressions": []
+          }
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 390,
+        "control": 38.29687284805768,
+        "historical": 38.29687284805768,
+        "regions": {
+          "header": 47.695806623931624,
+          "hero": 36.594188805926954,
+          "h1": 40.59794486215539,
+          "cta": 34.68671023965142,
+          "backgroundLeft": 12.052132701421801,
+          "backgroundRight": 12.052132701421801,
+          "footer": 200.26919026208125
+        },
+        "offscreen": [
+          "phone"
+        ],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 38.29687284805768,
+            "regressions": []
+          },
+          "hero-shell": {
+            "mae": 38.29687284805768,
+            "regressions": []
+          },
+          "hero-composition": {
+            "mae": 38.29687284805768,
+            "regressions": []
+          }
+        }
+      },
+      {
+        "path": "/",
+        "width": 320,
+        "control": 58.068532738095236,
+        "historical": 58.068532738095236,
+        "regions": {
+          "header": 31.408268229166666,
+          "hero": 51.919514544025155,
+          "h1": 60.381790476190474,
+          "cta": 64.75400584795322,
+          "phone": 120.7109857168048,
+          "backgroundLeft": 0.3588095238095238,
+          "backgroundRight": 0.34904761904761905,
+          "footer": 186.78496279761904
+        },
+        "offscreen": [],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 53.814345238095235,
+            "regressions": []
+          },
+          "hero-shell": {
+            "mae": 53.78545386904762,
+            "regressions": []
+          },
+          "hero-composition": {
+            "mae": 54.18129613095238,
+            "regressions": [
+              {
+                "region": "phone",
+                "delta": 2.893948745077296
+              }
+            ]
+          }
+        }
+      },
+      {
+        "path": "/download",
+        "width": 320,
+        "control": 49.65695089285714,
+        "historical": 49.65695089285714,
+        "regions": {
+          "hero": 46.68773065476191,
+          "h1": 68.52964975845411,
+          "backgroundLeft": 2.3333333333333335,
+          "backgroundRight": 2.3333333333333335
+        },
+        "offscreen": [
+          "header",
+          "cta",
+          "phone",
+          "footer"
+        ],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 49.65695089285714,
+            "regressions": []
+          },
+          "hero-shell": {
+            "mae": 49.65695089285714,
+            "regressions": []
+          },
+          "hero-composition": {
+            "mae": 49.65695089285714,
+            "regressions": []
+          }
+        }
+      },
+      {
+        "path": "/privacy",
+        "width": 320,
+        "control": 43.0851369047619,
+        "historical": 43.0851369047619,
+        "regions": {
+          "header": 32.07516276041667,
+          "hero": 48.36255852059925,
+          "h1": 47.74743107769424,
+          "cta": 77.90278382958121,
+          "backgroundLeft": 12,
+          "backgroundRight": 12,
+          "footer": 197.2325505952381
+        },
+        "offscreen": [
+          "phone"
+        ],
+        "candidates": {
+          "hero-titanium": {
+            "mae": 43.0851369047619,
+            "regressions": []
+          },
+          "hero-shell": {
+            "mae": 43.0851369047619,
+            "regressions": []
+          },
+          "hero-composition": {
+            "mae": 43.0851369047619,
+            "regressions": []
+          }
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Footer ROI is matched bottom anchor; tiny differences in control footer between runs observed, so candidate regressions are not all causally attributable to CSS. Strict gate rejects regardless.",
+    "Hero ROI is heuristic, edge strips are proxies, regions overlap, not all regions exist on all routes.",
+    "No screenshots persisted or used to render; no public deployment.",
+    "Production requests halted on HTTP 403/429; neither V3.2 audit encountered restrictions. Historical independent apt install failed on HTTP 403; no bypass."
+  ]
 }
