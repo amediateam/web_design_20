@@ -1,0 +1,4 @@
+/* V3.4 candidate: dormant semantic layers do not participate in layout/paint.
+   Active shadow stays on original frame. No new visual styling. */
+.phone-layered{position:static}
+.phone-layered>.phone-shadow,.phone-layered>.phone-bezel,.phone-layered>.phone-reflection{display:none}
